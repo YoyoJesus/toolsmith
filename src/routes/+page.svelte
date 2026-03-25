@@ -24,7 +24,7 @@
 
 	<div class="mx-auto w-full max-w-5xl px-4 pb-10 pt-4" id="home">
 		<header
-			class="sticky top-3 z-20 flex items-center justify-between gap-3 rounded-2xl border border-cyan-300/20 bg-slate-900/75 px-4 py-3 backdrop-blur-xl"
+			class="aero-panel sticky top-3 z-20 flex items-center justify-between gap-3 rounded-2xl border border-cyan-300/20 bg-slate-900/75 px-4 py-3 backdrop-blur-xl"
 		>
 			<a href="#home" class="flex items-center gap-3 font-semibold tracking-tight">
 				<span
@@ -37,16 +37,17 @@
 			<nav class="flex items-center gap-3 text-sm text-slate-300">
 				<a class="hover:text-white" href="#tools">Tools</a>
 				<a class="hover:text-white" href="#roadmap">Roadmap</a>
-				<a
-					class="rounded-full border border-cyan-300/40 bg-cyan-400/15 px-3 py-1 font-semibold text-cyan-200 hover:bg-cyan-300/25"
-					href="#tools"
-					>Open Hub</a
-				>
+				<a class="frutiger-button frutiger-button--compact" href="#tools">
+					<span class="inner">
+						<span class="top-white" aria-hidden="true"></span>
+						<span class="text">Open Hub</span>
+					</span>
+				</a>
 			</nav>
 		</header>
 
 		<section class="mt-4 grid gap-4 lg:grid-cols-[1.35fr_0.65fr]">
-			<div class="relative rounded-3xl border border-cyan-300/20 bg-slate-900/80 p-6 backdrop-blur-xl">
+			<div class="aero-panel relative rounded-3xl border border-cyan-300/20 bg-slate-900/80 p-6 backdrop-blur-xl">
 				<div
 					class="pointer-events-none absolute inset-0 rounded-3xl"
 					style="background: linear-gradient(160deg, rgba(255,255,255,0.16), rgba(255,255,255,0.02) 35%, transparent 60%);"
@@ -61,16 +62,18 @@
 				</p>
 
 				<div class="mt-6 flex flex-wrap gap-3">
-					<a
-						class="rounded-2xl border border-cyan-300/50 bg-cyan-300/90 px-5 py-3 font-semibold text-slate-950 shadow-[0_0_28px_rgba(0,194,255,0.28)] transition hover:scale-[1.01] hover:bg-cyan-200"
-						href="#tools"
-						>Open tools</a
-					>
-					<a
-						class="rounded-2xl border border-slate-600/60 bg-slate-900/45 px-5 py-3 font-semibold text-slate-100 transition hover:bg-slate-800/70"
-						href="#roadmap"
-						>Roadmap</a
-					>
+					<a class="frutiger-button" href="#tools">
+						<span class="inner">
+							<span class="top-white" aria-hidden="true"></span>
+							<span class="text">Open tools</span>
+						</span>
+					</a>
+					<a class="frutiger-button frutiger-button--soft" href="#roadmap">
+						<span class="inner">
+							<span class="top-white" aria-hidden="true"></span>
+							<span class="text">Roadmap</span>
+						</span>
+					</a>
 				</div>
 
 				<div class="mt-5 flex flex-wrap gap-2">
@@ -88,38 +91,15 @@
 					>
 				</div>
 			</div>
-
-			<aside class="relative rounded-3xl border border-cyan-300/20 bg-slate-900/80 p-5 backdrop-blur-xl">
-				<div
-					class="pointer-events-none absolute inset-0 rounded-3xl"
-					style="background: linear-gradient(160deg, rgba(255,255,255,0.13), rgba(255,255,255,0.02) 35%, transparent 60%);"
-				></div>
-				<p class="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-200">Current lineup</p>
-				<div class="mt-4 grid gap-3">
-					<div class="rounded-2xl border border-slate-700/60 bg-slate-900/55 p-4">
-						<p class="font-mono text-xs text-slate-400">email.barknote.top</p>
-						<p class="mt-1 font-semibold">Email Signature Maker</p>
-					</div>
-					<div class="rounded-2xl border border-slate-700/60 bg-slate-900/55 p-4">
-						<p class="font-mono text-xs text-slate-400">rg.barknote.top</p>
-						<p class="mt-1 font-semibold">Resume Builder</p>
-					</div>
-					<div class="rounded-2xl border border-slate-700/60 bg-slate-900/55 p-4">
-						<p class="font-mono text-xs text-slate-400">game.barknote.top</p>
-						<p class="mt-1 font-semibold">Game</p>
-					</div>
-				</div>
-				<p class="mt-4 text-sm text-slate-300">Aero gloss, product-first layout.</p>
-			</aside>
 		</section>
 
 		<section
-			class="mt-4 rounded-3xl border border-cyan-300/20 bg-slate-900/80 p-2 backdrop-blur-xl"
+			class="aero-panel mt-4 rounded-3xl border border-cyan-300/20 bg-slate-900/80 p-2 backdrop-blur-xl"
 			id="tools"
 			aria-label="Tool subdomains"
 		>
 			<article
-				class="grid items-center gap-3 rounded-2xl border border-slate-700/60 bg-slate-900/55 px-5 py-4 transition hover:-translate-y-0.5 hover:bg-slate-800/75 md:grid-cols-[1fr_auto_auto]"
+				class="aero-item grid items-center gap-3 rounded-2xl border border-slate-700/60 bg-slate-900/55 px-5 py-4 transition hover:-translate-y-0.5 hover:bg-slate-800/75 md:grid-cols-[1fr_auto_auto]"
 			>
 				<div>
 					<p class="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-200">Live</p>
@@ -133,17 +113,16 @@
 				>
 					email.barknote.top
 				</p>
-				<a
-					class="w-fit rounded-xl bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-cyan-200"
-					href="https://email.barknote.top"
-					rel="noreferrer"
-					target="_blank"
-					>Launch</a
-				>
+				<a class="frutiger-button frutiger-button--sm" href="https://email.barknote.top" rel="noreferrer" target="_blank">
+					<span class="inner">
+						<span class="top-white" aria-hidden="true"></span>
+						<span class="text">Launch</span>
+					</span>
+				</a>
 			</article>
 
 			<article
-				class="mt-2 grid items-center gap-3 rounded-2xl border border-slate-700/60 bg-slate-900/55 px-5 py-4 transition hover:-translate-y-0.5 hover:bg-slate-800/75 md:grid-cols-[1fr_auto_auto]"
+				class="aero-item mt-2 grid items-center gap-3 rounded-2xl border border-slate-700/60 bg-slate-900/55 px-5 py-4 transition hover:-translate-y-0.5 hover:bg-slate-800/75 md:grid-cols-[1fr_auto_auto]"
 			>
 				<div>
 					<p class="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-200">Live</p>
@@ -157,17 +136,16 @@
 				>
 					rg.barknote.top
 				</p>
-				<a
-					class="w-fit rounded-xl bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-cyan-200"
-					href="https://rg.barknote.top"
-					rel="noreferrer"
-					target="_blank"
-					>Launch</a
-				>
+				<a class="frutiger-button frutiger-button--sm" href="https://rg.barknote.top" rel="noreferrer" target="_blank">
+					<span class="inner">
+						<span class="top-white" aria-hidden="true"></span>
+						<span class="text">Launch</span>
+					</span>
+				</a>
 			</article>
 
 			<article
-				class="mt-2 grid items-center gap-3 rounded-2xl border border-slate-700/60 bg-slate-900/55 px-5 py-4 transition hover:-translate-y-0.5 hover:bg-slate-800/75 md:grid-cols-[1fr_auto_auto]"
+				class="aero-item mt-2 grid items-center gap-3 rounded-2xl border border-slate-700/60 bg-slate-900/55 px-5 py-4 transition hover:-translate-y-0.5 hover:bg-slate-800/75 md:grid-cols-[1fr_auto_auto]"
 			>
 				<div>
 					<p class="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-200">Live</p>
@@ -181,38 +159,18 @@
 				>
 					game.barknote.top
 				</p>
-				<a
-					class="w-fit rounded-xl bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-cyan-200"
-					href="https://game.barknote.top"
-					rel="noreferrer"
-					target="_blank"
-					>Launch</a
-				>
+				<a class="frutiger-button frutiger-button--sm" href="https://game.barknote.top" rel="noreferrer" target="_blank">
+					<span class="inner">
+						<span class="top-white" aria-hidden="true"></span>
+						<span class="text">Launch</span>
+					</span>
+				</a>
 			</article>
 
-			<article
-				class="mt-2 grid items-center gap-3 rounded-2xl border border-slate-700/65 bg-slate-900/45 px-5 py-4 opacity-90 md:grid-cols-[1fr_auto_auto]"
-			>
-				<div>
-					<p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Upcoming</p>
-					<h2 class="mt-1 text-lg font-semibold tracking-tight">More subdomains soon</h2>
-					<p class="mt-1 text-sm text-slate-300">New focused tools will ship with the same speed-first UX.</p>
-				</div>
-				<p
-					class="w-fit rounded-xl border border-slate-700/65 bg-slate-900/60 px-3 py-1 font-mono text-xs text-slate-300"
-				>
-					coming-soon.barknote.top
-				</p>
-				<a
-					class="w-fit rounded-xl border border-slate-600/60 bg-slate-900/60 px-4 py-2 text-sm font-semibold text-slate-100 hover:bg-slate-800/75"
-					href="#roadmap"
-					>View plan</a
-				>
-			</article>
 		</section>
 
 		<section
-			class="relative mt-4 rounded-3xl border border-cyan-300/20 bg-slate-900/80 p-6 backdrop-blur-xl"
+			class="aero-panel relative mt-4 rounded-3xl border border-cyan-300/20 bg-slate-900/80 p-6 backdrop-blur-xl"
 			id="roadmap"
 		>
 			<div
@@ -221,19 +179,19 @@
 			></div>
 			<h3 class="text-lg font-semibold tracking-tight">What is coming next</h3>
 			<div class="mt-4 grid gap-3 md:grid-cols-3">
-				<article class="rounded-2xl border border-slate-700/60 bg-slate-900/55 p-4">
+				<article class="aero-item rounded-2xl border border-slate-700/60 bg-slate-900/55 p-4">
 					<h4 class="font-semibold">Creator-focused launches</h4>
 					<p class="mt-2 text-sm text-slate-300">
 						More professional profile and portfolio tools are planned under new subdomains.
 					</p>
 				</article>
-				<article class="rounded-2xl border border-slate-700/60 bg-slate-900/55 p-4">
+				<article class="aero-item rounded-2xl border border-slate-700/60 bg-slate-900/55 p-4">
 					<h4 class="font-semibold">Unified output style</h4>
 					<p class="mt-2 text-sm text-slate-300">
 						Consistent visual language across tools while preserving each tool's specialized workflow.
 					</p>
 				</article>
-				<article class="rounded-2xl border border-slate-700/60 bg-slate-900/55 p-4">
+				<article class="aero-item rounded-2xl border border-slate-700/60 bg-slate-900/55 p-4">
 					<h4 class="font-semibold">Performance first</h4>
 					<p class="mt-2 text-sm text-slate-300">Lean pages, fast load times, and clean interactions.</p>
 				</article>
@@ -245,3 +203,155 @@
 		</footer>
 	</div>
 </div>
+
+<style>
+	.aero-panel {
+		position: relative;
+		overflow: hidden;
+	}
+
+	.aero-panel::before {
+		content: '';
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		background: linear-gradient(165deg, rgb(255 255 255 / 0.14), rgb(255 255 255 / 0.02) 34%, transparent 58%);
+	}
+
+	.aero-item {
+		position: relative;
+		overflow: hidden;
+	}
+
+	.aero-item::before {
+		content: '';
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		background: linear-gradient(160deg, rgb(255 255 255 / 0.08), transparent 48%);
+		opacity: 0.7;
+	}
+
+	.frutiger-button {
+		position: relative;
+		display: inline-block;
+		width: fit-content;
+		padding: 2px;
+		border-radius: 0.7rem;
+		text-decoration: none;
+		text-shadow: 1px 1px rgb(0 0 0 / 0.65);
+		background: linear-gradient(180deg, rgb(0 108 170), rgb(0 195 255));
+		box-shadow: 0 4px 10px rgb(0 0 0 / 0.45), 0 0 20px rgb(0 194 255 / 0.18);
+		transition: transform 180ms ease, box-shadow 180ms ease;
+	}
+
+	.frutiger-button:hover {
+		box-shadow: 0 8px 14px rgb(0 0 0 / 0.5), 0 0 24px rgb(0 194 255 / 0.28);
+		transform: translateY(-1px);
+	}
+
+	.frutiger-button:active {
+		box-shadow: 0 1px 6px rgb(0 0 0 / 0.55);
+		transform: translateY(1px);
+	}
+
+	.frutiger-button .inner {
+		position: relative;
+		display: block;
+		overflow: hidden;
+		border-radius: 0.58rem;
+		padding: 0.72rem 1.22rem;
+		background:
+			radial-gradient(circle at 50% 100%, rgb(48 248 248 / 0.8) 10%, rgb(48 248 248 / 0) 56%),
+			linear-gradient(180deg, rgb(0 82 106), rgb(0 157 205));
+	}
+
+	.frutiger-button .inner::before {
+		content: '';
+		position: absolute;
+		inset: 0;
+		background: linear-gradient(-65deg, transparent 40%, rgb(255 255 255 / 0.46) 50%, transparent 70%);
+		background-size: 200% 100%;
+		background-repeat: no-repeat;
+		animation: thing 3s ease infinite;
+	}
+
+	.frutiger-button .top-white {
+		position: absolute;
+		inset: 0 -8em;
+		border-radius: inherit;
+		background: radial-gradient(circle at 50% -270%, rgb(255 255 255) 45%, rgb(255 255 255 / 0.38) 60%, transparent 60%);
+	}
+
+	.frutiger-button .inner::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		border-radius: inherit;
+		box-shadow: inset 0 2px 8px -2px transparent;
+		transition: box-shadow 180ms ease;
+	}
+
+	.frutiger-button:active .inner::after {
+		box-shadow: inset 0 2px 8px -2px rgb(0 0 0 / 0.65);
+	}
+
+	.frutiger-button .text {
+		position: relative;
+		z-index: 1;
+		font-weight: 600;
+		font-size: 0.95rem;
+		color: rgb(255 255 255);
+	}
+
+	.frutiger-button--soft {
+		background: linear-gradient(180deg, rgb(70 78 104), rgb(51 60 83));
+	}
+
+	.frutiger-button--soft .inner {
+		background:
+			radial-gradient(circle at 50% 100%, rgb(148 163 184 / 0.35) 10%, transparent 56%),
+			linear-gradient(180deg, rgb(52 64 90), rgb(38 47 67));
+	}
+
+	.frutiger-button--compact {
+		border-radius: 999px;
+	}
+
+	.frutiger-button--compact .inner {
+		border-radius: 999px;
+		padding: 0.38rem 0.85rem;
+	}
+
+	.frutiger-button--sm {
+		justify-self: end;
+	}
+
+	.frutiger-button--sm .inner {
+		padding: 0.5rem 0.95rem;
+	}
+
+	.frutiger-button--sm .text,
+	.frutiger-button--compact .text {
+		font-size: 0.85rem;
+	}
+
+	@keyframes thing {
+		0% {
+			background-position: 130%;
+			opacity: 1;
+		}
+
+		to {
+			background-position: -166%;
+			opacity: 0;
+		}
+	}
+
+	@media (max-width: 768px) {
+		.frutiger-button--sm {
+			position: relative;
+			justify-self: start;
+		}
+	}
+</style>
