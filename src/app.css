@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+/* Optional: a tiny aero accent without fighting Skeleton */
+:root {
+	--barknote-aero: 180 80% 55%;
+}
