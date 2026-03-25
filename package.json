@@ -26,6 +26,7 @@
 		"vite": "^7.3.1"
 	},
 	"dependencies": {
+		"7.css": "^0.21.1",
 		"@skeletonlabs/skeleton": "^4.13.0",
 		"@skeletonlabs/tw-plugin": "^0.4.1"
 	}

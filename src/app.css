@@ -1,19 +1,11 @@
 @import 'tailwindcss';
+@import '7.css/dist/7.scoped.css';
 
 /* Optional: a tiny aero accent without fighting Skeleton */
 :root {
 	--barknote-aero: 180 80% 55%;
 	--xp-shell: #3a6ea5;
 	--xp-shell-deep: #0b3d91;
-	--xp-title-top: #2b63c6;
-	--xp-title-bottom: #0f46a0;
-	--xp-surface: #ece9d8;
-	--xp-surface-2: #f8f6ea;
-	--xp-text: #1b1b1b;
-	--xp-border-dark: #404040;
-	--xp-border-mid: #808080;
-	--xp-border-light: #ffffff;
-	--xp-link: #003399;
 }
 
 .xp-page {
@@ -24,121 +16,93 @@
 		linear-gradient(180deg, #6aa6e5 0%, var(--xp-shell) 62%, var(--xp-shell-deep) 100%);
 }
 
-.xp-window {
-	border: 1px solid var(--xp-border-dark);
-	box-shadow:
-		inset -1px -1px 0 0 var(--xp-border-mid),
-		inset 1px 1px 0 0 var(--xp-border-light),
-		0 8px 24px rgb(0 0 0 / 0.35);
-	background: var(--xp-surface);
-	color: var(--xp-text);
+.win7 .title-bar-text {
+	color: #fff;
+	text-shadow: 0 1px 0 rgb(0 0 0 / 0.35);
 }
 
-.xp-titlebar {
+.win7 .window-body {
+	color: #1f1f1f;
+}
+
+.win7 .window-body h1,
+.win7 .window-body h2,
+.win7 .window-body h3 {
+	color: #132f57;
+}
+
+.win7 .window-body p,
+.win7 .window-body li {
+	color: #1f1f1f;
+}
+
+.hub-actions {
 	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 0.75rem;
-	padding: 0.3rem 0.45rem;
-	border-bottom: 1px solid #032a72;
-	background: linear-gradient(180deg, var(--xp-title-top) 0%, var(--xp-title-bottom) 100%);
-	color: #fff;
-	font-family: Tahoma, Verdana, Segoe UI, sans-serif;
-	font-size: 0.9rem;
-	font-weight: 700;
+	flex-wrap: wrap;
+	gap: 0.5rem;
 }
 
-.xp-titlebar-text {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.45rem;
-	min-width: 0;
-	white-space: nowrap;
-	overflow: hidden;
-	text-overflow: ellipsis;
+.hub-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35rem;
+	font-size: 0.78rem;
 }
 
-.xp-titlebar-dot {
-	width: 0.72rem;
-	height: 0.72rem;
-	border-radius: 999px;
-	background: radial-gradient(circle at 35% 35%, #ebf6ff 0%, #9aceff 38%, #1f62c2 100%);
-	border: 1px solid rgb(255 255 255 / 0.7);
-}
-
-.xp-window-actions {
-	display: inline-flex;
-	gap: 0.22rem;
-}
-
-.xp-window-btn {
-	width: 1.05rem;
-	height: 1.05rem;
-	display: inline-grid;
-	place-items: center;
-	border: 1px solid #113c92;
-	box-shadow: inset 1px 1px 0 0 rgb(255 255 255 / 0.7);
-	background: linear-gradient(180deg, #8eb9ff 0%, #2d68cb 100%);
-	font-size: 0.65rem;
-	font-weight: 700;
-	line-height: 1;
-	color: #fff;
-}
-
-.xp-window-body {
-	padding: 1rem;
-	background: linear-gradient(180deg, var(--xp-surface-2) 0%, var(--xp-surface) 100%);
-	font-family: Tahoma, Verdana, Segoe UI, sans-serif;
-}
-
-.xp-window-body h1,
-.xp-window-body h2,
-.xp-window-body h3,
-.xp-window-body h4 {
-	color: #0e2855;
-}
-
-.xp-window-body p,
-.xp-window-body li {
-	color: #2c2c2c;
-}
-
-.xp-link {
-	color: var(--xp-link);
-	text-decoration: underline;
-	text-underline-offset: 2px;
-}
-
-.xp-link:hover {
-	color: #001d66;
-}
-
-.xp-card {
+.hub-tags span {
+	padding: 0.16rem 0.45rem;
 	border: 1px solid #9f9f9f;
-	box-shadow:
-		inset -1px -1px 0 0 #d6d6d6,
-		inset 1px 1px 0 0 #fff;
-	background: #f4f1e4;
-	padding: 0.8rem;
+	background: #f3f1e8;
+	color: #2e2e2e;
 }
 
-.xp-card:hover {
-	background: #fffbe9;
-}
-
-.xp-muted {
-	font-size: 0.75rem;
-	color: #47515f;
-	letter-spacing: 0.01em;
-}
-
-.xp-list {
+.hub-list {
 	display: grid;
-	gap: 0.55rem;
+	gap: 0.7rem;
+}
+
+.hub-row {
+	display: grid;
+	gap: 0.65rem;
+	align-items: center;
+	padding: 0.65rem;
+	border: 1px solid #b8b8b8;
+	background: #f7f6ef;
+}
+
+.hub-panel {
+	padding: 0.65rem;
+	border: 1px solid #b8b8b8;
+	background: #f7f6ef;
+}
+
+.hub-row p {
+	margin: 0;
+}
+
+.hub-subdomain {
+	font-size: 0.78rem;
+	color: #2f2f2f;
+}
+
+.hub-roadmap {
+	display: grid;
+	gap: 0.5rem;
+	padding-left: 1rem;
+}
+
+.hub-roadmap li {
+	margin: 0;
 }
 
 @media (max-width: 768px) {
-	.xp-window-body {
-		padding: 0.8rem;
+	.hub-row {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (min-width: 768px) {
+	.hub-row {
+		grid-template-columns: 1fr auto;
 	}
 }
