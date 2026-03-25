@@ -9,7 +9,7 @@ const config: Config = {
 	plugins: [
 		skeleton({
 			themes: {
-				preset: ['skeleton']
+				preset: ['wintry']
 			}
 		})
 	]
