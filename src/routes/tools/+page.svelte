@@ -1,26 +1,51 @@
 <svelte:head>
 	<title>Barknote.top | Tools</title>
-	<meta name="description" content="Browse Barknote tools." />
+	<meta name="description" content="Browse the connected Barknote web tools and jump into each active app." />
 </svelte:head>
 
-<div class="mx-auto w-full max-w-5xl px-4 pb-10 pt-6">
-	<header class="mb-6 flex items-center justify-between">
-		<h1 class="text-3xl font-semibold tracking-tight text-slate-100">Tools</h1>
-		<a class="text-cyan-300 hover:text-cyan-200" href="/main">Back to main</a>
-	</header>
+<div class="xp-page px-4 pb-10 pt-6">
+	<div class="mx-auto w-full max-w-5xl">
+		<section class="xp-window">
+			<div class="xp-titlebar">
+				<div class="xp-titlebar-text">
+					<span class="xp-titlebar-dot" aria-hidden="true"></span>
+					<span>Barknote Tools</span>
+				</div>
+				<div class="xp-window-actions" aria-hidden="true">
+					<span class="xp-window-btn">_</span>
+					<span class="xp-window-btn">[]</span>
+					<span class="xp-window-btn">X</span>
+				</div>
+			</div>
 
-	<section class="grid gap-3">
-		<a class="rounded-2xl border border-slate-700/60 bg-slate-900/70 p-5 text-slate-100 hover:border-cyan-300/35" href="https://email.barknote.top" rel="noreferrer" target="_blank">
-			<p class="text-xs text-slate-400">email.barknote.top</p>
-			<p class="mt-1 text-lg font-semibold">Email Signature Maker</p>
-		</a>
-		<a class="rounded-2xl border border-slate-700/60 bg-slate-900/70 p-5 text-slate-100 hover:border-cyan-300/35" href="https://rg.barknote.top" rel="noreferrer" target="_blank">
-			<p class="text-xs text-slate-400">rg.barknote.top</p>
-			<p class="mt-1 text-lg font-semibold">Resume Builder</p>
-		</a>
-		<a class="rounded-2xl border border-slate-700/60 bg-slate-900/70 p-5 text-slate-100 hover:border-cyan-300/35" href="https://game.barknote.top" rel="noreferrer" target="_blank">
-			<p class="text-xs text-slate-400">game.barknote.top</p>
-			<p class="mt-1 text-lg font-semibold">Game</p>
-		</a>
-	</section>
+			<div class="xp-window-body">
+				<header class="mb-4 flex items-center justify-between gap-3">
+					<h1 class="text-2xl font-bold">Connected Tools</h1>
+					<a class="xp-link text-sm" href="/">Back to home</a>
+				</header>
+
+				<p class="mb-4 text-sm">
+					This is the directory for the Barknote ecosystem: separate apps, one connected platform.
+				</p>
+
+				<section class="xp-list" aria-label="Tool links">
+					<a class="xp-card block" href="https://email.barknote.top" rel="noreferrer" target="_blank">
+						<p class="xp-muted">email.barknote.top</p>
+						<p class="mt-1 text-lg font-bold">Email Signature Maker</p>
+						<p class="mt-1 text-sm">Identity and profile workflow app.</p>
+					</a>
+					<a class="xp-card block" href="https://rg.barknote.top" rel="noreferrer" target="_blank">
+						<p class="xp-muted">rg.barknote.top</p>
+						<p class="mt-1 text-lg font-bold">Resume Builder</p>
+						<p class="mt-1 text-sm">Career document creation workflow app.</p>
+					</a>
+					<a class="xp-card block" href="https://game.barknote.top" rel="noreferrer" target="_blank">
+						<p class="xp-muted">game.barknote.top</p>
+						<p class="mt-1 text-lg font-bold">Game</p>
+						<p class="mt-1 text-sm">Experimental interactive app in the network.</p>
+					</a>
+				</section>
+			</div>
+		</section>
+	</div>
 </div>

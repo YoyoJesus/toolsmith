@@ -3,4 +3,142 @@
 /* Optional: a tiny aero accent without fighting Skeleton */
 :root {
 	--barknote-aero: 180 80% 55%;
+	--xp-shell: #3a6ea5;
+	--xp-shell-deep: #0b3d91;
+	--xp-title-top: #2b63c6;
+	--xp-title-bottom: #0f46a0;
+	--xp-surface: #ece9d8;
+	--xp-surface-2: #f8f6ea;
+	--xp-text: #1b1b1b;
+	--xp-border-dark: #404040;
+	--xp-border-mid: #808080;
+	--xp-border-light: #ffffff;
+	--xp-link: #003399;
+}
+
+.xp-page {
+	min-height: 100dvh;
+	background:
+		radial-gradient(700px 320px at 95% -12%, rgb(255 255 255 / 0.2), transparent 62%),
+		radial-gradient(700px 340px at 0% 115%, rgb(0 29 128 / 0.4), transparent 66%),
+		linear-gradient(180deg, #6aa6e5 0%, var(--xp-shell) 62%, var(--xp-shell-deep) 100%);
+}
+
+.xp-window {
+	border: 1px solid var(--xp-border-dark);
+	box-shadow:
+		inset -1px -1px 0 0 var(--xp-border-mid),
+		inset 1px 1px 0 0 var(--xp-border-light),
+		0 8px 24px rgb(0 0 0 / 0.35);
+	background: var(--xp-surface);
+	color: var(--xp-text);
+}
+
+.xp-titlebar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	padding: 0.3rem 0.45rem;
+	border-bottom: 1px solid #032a72;
+	background: linear-gradient(180deg, var(--xp-title-top) 0%, var(--xp-title-bottom) 100%);
+	color: #fff;
+	font-family: Tahoma, Verdana, Segoe UI, sans-serif;
+	font-size: 0.9rem;
+	font-weight: 700;
+}
+
+.xp-titlebar-text {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.45rem;
+	min-width: 0;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.xp-titlebar-dot {
+	width: 0.72rem;
+	height: 0.72rem;
+	border-radius: 999px;
+	background: radial-gradient(circle at 35% 35%, #ebf6ff 0%, #9aceff 38%, #1f62c2 100%);
+	border: 1px solid rgb(255 255 255 / 0.7);
+}
+
+.xp-window-actions {
+	display: inline-flex;
+	gap: 0.22rem;
+}
+
+.xp-window-btn {
+	width: 1.05rem;
+	height: 1.05rem;
+	display: inline-grid;
+	place-items: center;
+	border: 1px solid #113c92;
+	box-shadow: inset 1px 1px 0 0 rgb(255 255 255 / 0.7);
+	background: linear-gradient(180deg, #8eb9ff 0%, #2d68cb 100%);
+	font-size: 0.65rem;
+	font-weight: 700;
+	line-height: 1;
+	color: #fff;
+}
+
+.xp-window-body {
+	padding: 1rem;
+	background: linear-gradient(180deg, var(--xp-surface-2) 0%, var(--xp-surface) 100%);
+	font-family: Tahoma, Verdana, Segoe UI, sans-serif;
+}
+
+.xp-window-body h1,
+.xp-window-body h2,
+.xp-window-body h3,
+.xp-window-body h4 {
+	color: #0e2855;
+}
+
+.xp-window-body p,
+.xp-window-body li {
+	color: #2c2c2c;
+}
+
+.xp-link {
+	color: var(--xp-link);
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.xp-link:hover {
+	color: #001d66;
+}
+
+.xp-card {
+	border: 1px solid #9f9f9f;
+	box-shadow:
+		inset -1px -1px 0 0 #d6d6d6,
+		inset 1px 1px 0 0 #fff;
+	background: #f4f1e4;
+	padding: 0.8rem;
+}
+
+.xp-card:hover {
+	background: #fffbe9;
+}
+
+.xp-muted {
+	font-size: 0.75rem;
+	color: #47515f;
+	letter-spacing: 0.01em;
+}
+
+.xp-list {
+	display: grid;
+	gap: 0.55rem;
+}
+
+@media (max-width: 768px) {
+	.xp-window-body {
+		padding: 0.8rem;
+	}
 }
