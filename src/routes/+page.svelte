@@ -184,7 +184,7 @@
 					<article class="hub-row">
 						<div>
 							<h2 class="text-lg font-bold">Email Signature Maker</h2>
-							<p class="mt-1 text-sm">A profile-focused utility in the Barknote network for fast signature generation.</p>
+							<p class="mt-1 text-sm">A system for creating professional email signatures. Supports typst and html output.</p>
 							<p class="hub-subdomain mt-2">email.barknote.top</p>
 						</div>
 						<button
@@ -198,7 +198,7 @@
 					<article class="hub-row">
 						<div>
 							<h2 class="text-lg font-bold">Resume Builder</h2>
-							<p class="mt-1 text-sm">A document workflow tool that complements the profile suite and ships independently.</p>
+							<p class="mt-1 text-sm">A typst-based resume builder that generates pdf output.</p>
 							<p class="hub-subdomain mt-2">rg.barknote.top</p>
 						</div>
 						<button
@@ -212,7 +212,7 @@
 					<article class="hub-row">
 						<div>
 							<h2 class="text-lg font-bold">Game</h2>
-							<p class="mt-1 text-sm">A creative sandbox app in the same ecosystem, proving the platform can support diverse tools.</p>
+							<p class="mt-1 text-sm">A very basic, hastily built break-out clone.</p>
 							<p class="hub-subdomain mt-2">game.barknote.top</p>
 						</div>
 						<button
@@ -244,15 +244,15 @@
 				<div class="grid gap-2 md:grid-cols-3">
 					<article class="hub-panel">
 						<h3 class="font-bold">New connected tools</h3>
-						<p class="mt-2 text-sm">Ship more focused web apps that plug into the Barknote ecosystem.</p>
+						<p class="mt-2 text-sm">Expand to include other typst-based applications.</p>
 					</article>
 					<article class="hub-panel">
-						<h3 class="font-bold">Shared design language</h3>
-						<p class="mt-2 text-sm">Keep tools recognizable as one family while preserving product-specific workflows.</p>
+						<h3 class="font-bold">Unified user experience</h3>
+						<p class="mt-2 text-sm">Create a consistent interface and interaction model across all tools.</p>
 					</article>
 					<article class="hub-panel">
-						<h3 class="font-bold">Fast shipping cadence</h3>
-						<p class="mt-2 text-sm">Iterate quickly, keep performance strong, and release improvements continuously.</p>
+						<h3 class="font-bold">Continuous improvement</h3>
+						<p class="mt-2 text-sm">Regularly update and enhance the tools based on user feedback and technological advancements.</p>
 					</article>
 				</div>
 			</div>
