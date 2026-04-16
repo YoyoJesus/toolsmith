@@ -1,127 +1,3 @@
-<script lang="ts">
-	import { onMount } from 'svelte';
-
-	type WindowId = 'hub' | 'tools' | 'roadmap';
-
-	type WindowState = {
-		title: string;
-		minimized: boolean;
-		maximized: boolean;
-		closed: boolean;
-	};
-
-	const windowOrder: WindowId[] = ['hub', 'tools', 'roadmap'];
-
-	let hubWindowEl: HTMLElement | null = null;
-	let toolsWindowEl: HTMLElement | null = null;
-	let roadmapWindowEl: HTMLElement | null = null;
-
-	let activeWindow = $state<WindowId>('hub');
-	let windows = $state<Record<WindowId, WindowState>>({
-		hub: { title: 'Barknote Hub', minimized: false, maximized: false, closed: false },
-		tools: { title: 'Tool Subdomains', minimized: false, maximized: false, closed: false },
-		roadmap: { title: 'What Is Coming Next', minimized: false, maximized: false, closed: false }
-	});
-
-	function nextVisibleWindow(): WindowId | null {
-		for (const id of windowOrder) {
-			const w = windows[id];
-			if (!w.closed && !w.minimized) {
-				return id;
-			}
-		}
-		return null;
-	}
-
-	function activateWindow(id: WindowId) {
-		const w = windows[id];
-		if (w.closed || w.minimized) return;
-		activeWindow = id;
-	}
-
-	function minimizeWindow(id: WindowId) {
-		windows = {
-			...windows,
-			[id]: { ...windows[id], minimized: true, maximized: false }
-		};
-
-		if (activeWindow === id) {
-			const next = nextVisibleWindow();
-			if (next) activeWindow = next;
-		}
-	}
-
-	function toggleMaximizeWindow(id: WindowId) {
-		const shouldMaximize = !windows[id].maximized;
-		windows = {
-			hub: { ...windows.hub, maximized: false },
-			tools: { ...windows.tools, maximized: false },
-			roadmap: { ...windows.roadmap, maximized: false },
-			[id]: {
-				...windows[id],
-				closed: false,
-				minimized: false,
-				maximized: shouldMaximize
-			}
-		};
-		activeWindow = id;
-	}
-
-	function closeWindow(id: WindowId) {
-		windows = {
-			...windows,
-			[id]: { ...windows[id], closed: true, minimized: false, maximized: false }
-		};
-
-		if (activeWindow === id) {
-			const next = nextVisibleWindow();
-			if (next) activeWindow = next;
-		}
-	}
-
-	function restoreWindow(id: WindowId) {
-		windows = {
-			...windows,
-			[id]: { ...windows[id], closed: false, minimized: false }
-		};
-		activeWindow = id;
-	}
-
-	function onTaskbarTabClick(id: WindowId) {
-		const w = windows[id];
-		if (w.closed || w.minimized) {
-			restoreWindow(id);
-			return;
-		}
-
-		if (activeWindow === id) {
-			minimizeWindow(id);
-			return;
-		}
-
-		activateWindow(id);
-	}
-
-	onMount(() => {
-		const cleanups: Array<() => void> = [];
-
-		const wireFocus = (node: HTMLElement | null, id: WindowId) => {
-			if (!node) return;
-			const handler = () => activateWindow(id);
-			node.addEventListener('mousedown', handler);
-			cleanups.push(() => node.removeEventListener('mousedown', handler));
-		};
-
-		wireFocus(hubWindowEl, 'hub');
-		wireFocus(toolsWindowEl, 'tools');
-		wireFocus(roadmapWindowEl, 'roadmap');
-
-		return () => {
-			for (const cleanup of cleanups) cleanup();
-		};
-	});
-</script>
-
 <svelte:head>
 	<title>Barknote.top</title>
 	<meta
@@ -130,33 +6,23 @@
 	/>
 </svelte:head>
 
-<div class="app-page home-desktop px-4 pb-10 pt-6" id="home">
-	<div class="windows-stack mx-auto w-full max-w-5xl space-y-4">
-		<section
-			class="card {activeWindow === 'hub' ? 'active' : ''} {windows.hub.maximized ? 'is-maximized' : ''}"
-			hidden={windows.hub.closed || windows.hub.minimized}
-			bind:this={hubWindowEl}
-		>
+<div class="app-page">
+	<main class="px-4 py-8">
+	<div class="mx-auto w-full max-w-5xl space-y-4">
+
+		<section class="card">
 			<div class="card-header">
 				<span class="card-title">Barknote Hub</span>
-				<div class="card-controls">
-					<button aria-label="Minimize" onclick={() => minimizeWindow('hub')}>—</button>
-					<button aria-label="Maximize" onclick={() => toggleMaximizeWindow('hub')}>□</button>
-					<button aria-label="Close" onclick={() => closeWindow('hub')}>×</button>
-				</div>
 			</div>
-
 			<div class="card-body">
-				<header class="mb-4 flex flex-wrap items-center justify-between gap-3">
+				<header class="mb-4">
 					<h1 class="text-2xl font-bold">A connected web tools hub, built and expanded in public.</h1>
 				</header>
-
 				<p class="text-sm leading-relaxed">
 					Barknote.top is the launchpad for many connected web tools. Each app ships on its own
 					subdomain, but they share one direction: fast UX, practical workflows, and continuous
 					iteration.
 				</p>
-
 				<div class="hub-tags mt-4">
 					<span>2 live apps</span>
 					<span>Connected ecosystem</span>
@@ -165,19 +31,9 @@
 			</div>
 		</section>
 
-		<section
-			class="card {activeWindow === 'tools' ? 'active' : ''} {windows.tools.maximized ? 'is-maximized' : ''}"
-			id="tools"
-			hidden={windows.tools.closed || windows.tools.minimized}
-			bind:this={toolsWindowEl}
-		>
+		<section class="card" id="tools">
 			<div class="card-header">
 				<span class="card-title">Tool Subdomains</span>
-				<div class="card-controls">
-					<button aria-label="Minimize" onclick={() => minimizeWindow('tools')}>—</button>
-					<button aria-label="Maximize" onclick={() => toggleMaximizeWindow('tools')}>□</button>
-					<button aria-label="Close" onclick={() => closeWindow('tools')}>×</button>
-				</div>
 			</div>
 			<div class="card-body">
 				<div class="hub-list">
@@ -214,19 +70,9 @@
 			</div>
 		</section>
 
-		<section
-			class="card {activeWindow === 'roadmap' ? 'active' : ''} {windows.roadmap.maximized ? 'is-maximized' : ''}"
-			id="roadmap"
-			hidden={windows.roadmap.closed || windows.roadmap.minimized}
-			bind:this={roadmapWindowEl}
-		>
+		<section class="card" id="roadmap">
 			<div class="card-header">
 				<span class="card-title">What Is Coming Next</span>
-				<div class="card-controls">
-					<button aria-label="Minimize" onclick={() => minimizeWindow('roadmap')}>—</button>
-					<button aria-label="Maximize" onclick={() => toggleMaximizeWindow('roadmap')}>□</button>
-					<button aria-label="Close" onclick={() => closeWindow('roadmap')}>×</button>
-				</div>
 			</div>
 			<div class="card-body">
 				<div class="grid gap-2 md:grid-cols-3">
@@ -247,22 +93,9 @@
 		</section>
 
 	</div>
+	</main>
 
-	<div class="navbar" role="navigation" aria-label="Panel navigation">
-		<div class="navbar-inner mx-auto w-full max-w-5xl">
-			<div class="nav-tabs">
-				{#each windowOrder as id}
-					<button
-						type="button"
-						class="nav-tab {activeWindow === id && !windows[id].minimized && !windows[id].closed ? 'is-active' : ''} {windows[id].closed ? 'is-closed' : ''}"
-						onclick={() => onTaskbarTabClick(id)}
-					>
-						{windows[id].title}
-					</button>
-				{/each}
-			</div>
-
-			<span class="nav-brand">{new Date().getFullYear()} · Barknote.top</span>
-		</div>
-	</div>
+	<footer class="site-footer">
+		<span>{new Date().getFullYear()} · Barknote.top</span>
+	</footer>
 </div>
