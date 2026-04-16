@@ -130,23 +130,23 @@
 	/>
 </svelte:head>
 
-<div class="xp-page win7 home-desktop px-4 pb-10 pt-6" id="home">
+<div class="app-page home-desktop px-4 pb-10 pt-6" id="home">
 	<div class="windows-stack mx-auto w-full max-w-5xl space-y-4">
 		<section
-			class="window {activeWindow === 'hub' ? 'active' : ''} {windows.hub.maximized ? 'is-maximized' : ''}"
+			class="card {activeWindow === 'hub' ? 'active' : ''} {windows.hub.maximized ? 'is-maximized' : ''}"
 			hidden={windows.hub.closed || windows.hub.minimized}
 			bind:this={hubWindowEl}
 		>
-			<div class="title-bar">
-				<div class="title-bar-text">Barknote Hub</div>
-				<div class="title-bar-controls">
-					<button aria-label="Minimize" onclick={() => minimizeWindow('hub')}></button>
-					<button aria-label="Maximize" onclick={() => toggleMaximizeWindow('hub')}></button>
-					<button aria-label="Close" onclick={() => closeWindow('hub')}></button>
+			<div class="card-header">
+				<span class="card-title">Barknote Hub</span>
+				<div class="card-controls">
+					<button aria-label="Minimize" onclick={() => minimizeWindow('hub')}>—</button>
+					<button aria-label="Maximize" onclick={() => toggleMaximizeWindow('hub')}>□</button>
+					<button aria-label="Close" onclick={() => closeWindow('hub')}>×</button>
 				</div>
 			</div>
 
-			<div class="window-body has-space">
+			<div class="card-body">
 				<header class="mb-4 flex flex-wrap items-center justify-between gap-3">
 					<h1 class="text-2xl font-bold">A connected web tools hub, built and expanded in public.</h1>
 				</header>
@@ -158,7 +158,7 @@
 				</p>
 
 				<div class="hub-tags mt-4">
-					<span>3 live apps</span>
+					<span>2 live apps</span>
 					<span>Connected ecosystem</span>
 					<span>Actively developing</span>
 				</div>
@@ -166,20 +166,20 @@
 		</section>
 
 		<section
-			class="window {activeWindow === 'tools' ? 'active' : ''} {windows.tools.maximized ? 'is-maximized' : ''}"
+			class="card {activeWindow === 'tools' ? 'active' : ''} {windows.tools.maximized ? 'is-maximized' : ''}"
 			id="tools"
 			hidden={windows.tools.closed || windows.tools.minimized}
 			bind:this={toolsWindowEl}
 		>
-			<div class="title-bar">
-				<div class="title-bar-text">Tool Subdomains</div>
-				<div class="title-bar-controls">
-					<button aria-label="Minimize" onclick={() => minimizeWindow('tools')}></button>
-					<button aria-label="Maximize" onclick={() => toggleMaximizeWindow('tools')}></button>
-					<button aria-label="Close" onclick={() => closeWindow('tools')}></button>
+			<div class="card-header">
+				<span class="card-title">Tool Subdomains</span>
+				<div class="card-controls">
+					<button aria-label="Minimize" onclick={() => minimizeWindow('tools')}>—</button>
+					<button aria-label="Maximize" onclick={() => toggleMaximizeWindow('tools')}>□</button>
+					<button aria-label="Close" onclick={() => closeWindow('tools')}>×</button>
 				</div>
 			</div>
-			<div class="window-body has-space">
+			<div class="card-body">
 				<div class="hub-list">
 					<article class="hub-row">
 						<div>
@@ -189,6 +189,7 @@
 						</div>
 						<button
 							type="button"
+							class="btn"
 							onclick={() => window.open('https://email.barknote.top', '_blank', 'noopener,noreferrer')}
 						>
 							Launch
@@ -203,21 +204,8 @@
 						</div>
 						<button
 							type="button"
+							class="btn"
 							onclick={() => window.open('https://rg.barknote.top', '_blank', 'noopener,noreferrer')}
-						>
-							Launch
-						</button>
-					</article>
-
-					<article class="hub-row">
-						<div>
-							<h2 class="text-lg font-bold">Game</h2>
-							<p class="mt-1 text-sm">A very basic, hastily built break-out clone.</p>
-							<p class="hub-subdomain mt-2">game.barknote.top</p>
-						</div>
-						<button
-							type="button"
-							onclick={() => window.open('https://game.barknote.top', '_blank', 'noopener,noreferrer')}
 						>
 							Launch
 						</button>
@@ -227,20 +215,20 @@
 		</section>
 
 		<section
-			class="window {activeWindow === 'roadmap' ? 'active' : ''} {windows.roadmap.maximized ? 'is-maximized' : ''}"
+			class="card {activeWindow === 'roadmap' ? 'active' : ''} {windows.roadmap.maximized ? 'is-maximized' : ''}"
 			id="roadmap"
 			hidden={windows.roadmap.closed || windows.roadmap.minimized}
 			bind:this={roadmapWindowEl}
 		>
-			<div class="title-bar">
-				<div class="title-bar-text">What Is Coming Next</div>
-				<div class="title-bar-controls">
-					<button aria-label="Minimize" onclick={() => minimizeWindow('roadmap')}></button>
-					<button aria-label="Maximize" onclick={() => toggleMaximizeWindow('roadmap')}></button>
-					<button aria-label="Close" onclick={() => closeWindow('roadmap')}></button>
+			<div class="card-header">
+				<span class="card-title">What Is Coming Next</span>
+				<div class="card-controls">
+					<button aria-label="Minimize" onclick={() => minimizeWindow('roadmap')}>—</button>
+					<button aria-label="Maximize" onclick={() => toggleMaximizeWindow('roadmap')}>□</button>
+					<button aria-label="Close" onclick={() => closeWindow('roadmap')}>×</button>
 				</div>
 			</div>
-			<div class="window-body has-space">
+			<div class="card-body">
 				<div class="grid gap-2 md:grid-cols-3">
 					<article class="hub-panel">
 						<h3 class="font-bold">New connected tools</h3>
@@ -260,20 +248,13 @@
 
 	</div>
 
-	<div class="taskbar" role="navigation" aria-label="Desktop taskbar">
-		<div class="taskbar-inner mx-auto w-full max-w-5xl">
-			<span class="taskbar-mark" aria-hidden="true">
-				<span></span>
-				<span></span>
-				<span></span>
-				<span></span>
-			</span>
-
-			<div class="taskbar-tabs">
+	<div class="navbar" role="navigation" aria-label="Panel navigation">
+		<div class="navbar-inner mx-auto w-full max-w-5xl">
+			<div class="nav-tabs">
 				{#each windowOrder as id}
 					<button
 						type="button"
-						class="taskbar-tab {activeWindow === id && !windows[id].minimized && !windows[id].closed ? 'is-active' : ''} {windows[id].closed ? 'is-closed' : ''}"
+						class="nav-tab {activeWindow === id && !windows[id].minimized && !windows[id].closed ? 'is-active' : ''} {windows[id].closed ? 'is-closed' : ''}"
 						onclick={() => onTaskbarTabClick(id)}
 					>
 						{windows[id].title}
@@ -281,9 +262,7 @@
 				{/each}
 			</div>
 
-			<div class="taskbar-brand" aria-label="Barknote taskbar identity">
-				<span class="taskbar-meta">{new Date().getFullYear()} - Barknote.top</span>
-			</div>
+			<span class="nav-brand">{new Date().getFullYear()} · Barknote.top</span>
 		</div>
 	</div>
 </div>
