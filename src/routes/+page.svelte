@@ -2,7 +2,7 @@
 	<title>Barknote.top</title>
 	<meta
 		name="description"
-		content="Barknote.top is the landing hub for a growing network of connected web tools in active development."
+		content="Barknote is a suite of Typst-powered tools for professional documents: resumes, email signatures, business cards, and more."
 	/>
 </svelte:head>
 
@@ -16,16 +16,16 @@
 			</div>
 			<div class="card-body">
 				<header class="mb-4">
-					<h1 class="text-2xl font-bold">A connected web tools hub, built and expanded in public.</h1>
+					<h1 class="text-2xl font-bold">Professional document tools, powered by Typst.</h1>
 				</header>
 				<p class="text-sm leading-relaxed">
-					Barknote.top is the launchpad for many connected web tools. Each app ships on its own
-					subdomain, but they share one direction: fast UX, practical workflows, and continuous
-					iteration.
+					Barknote is a suite of tools for building professional documents: resumes, email
+					signatures, business cards, and more. Each tool is built on Typst and outputs in
+					whatever format makes the most sense for that document.
 				</p>
 				<div class="hub-tags mt-4">
-					<span>2 live apps</span>
-					<span>Connected ecosystem</span>
+					<span>Typst-powered</span>
+					<span>2 live tools</span>
 					<span>Actively developing</span>
 				</div>
 			</div>
@@ -75,18 +75,19 @@
 				<span class="card-title">What Is Coming Next</span>
 			</div>
 			<div class="card-body">
+				<p class="mb-4 text-sm">Every tool follows the same pattern: a focused form, a Typst template under the hood, and output in the format that makes sense for that document. The list of planned tools is long.</p>
 				<div class="grid gap-2 md:grid-cols-3">
 					<article class="hub-panel">
-						<h3 class="font-bold">New connected tools</h3>
-						<p class="mt-2 text-sm">Expand to include other typst-based applications.</p>
+						<h3 class="font-bold">Professional docs</h3>
+						<p class="mt-2 text-sm">Cover letters, academic CVs, reference sheets, speaker bios, business letters, invoices, and more.</p>
 					</article>
 					<article class="hub-panel">
-						<h3 class="font-bold">Unified user experience</h3>
-						<p class="mt-2 text-sm">Create a consistent interface and interaction model across all tools.</p>
+						<h3 class="font-bold">Events and organizations</h3>
+						<p class="mt-2 text-sm">Event badges, certificates, posters, and agendas. Useful for hackathons, clubs, and workshops.</p>
 					</article>
 					<article class="hub-panel">
-						<h3 class="font-bold">Continuous improvement</h3>
-						<p class="mt-2 text-sm">Regularly update and enhance the tools based on user feedback and technological advancements.</p>
+						<h3 class="font-bold">Academic and technical</h3>
+						<p class="mt-2 text-sm">Homework templates, lab reports, lecture notes, and CTF writeups. LaTeX quality without the LaTeX friction.</p>
 					</article>
 				</div>
 			</div>

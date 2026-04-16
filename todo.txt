@@ -1,0 +1,50 @@
+Barknote - Planned Tools
+========================
+
+Pattern: single-purpose form -> Typst template -> best output format for that doc
+
+
+Personal / Professional Docs
+-----------------------------
+[ ] cover.barknote.top  - cover letter generator (pair with resume maker, share data)
+[ ] cv.barknote.top     - academic CV (publications, teaching, grants — longer format than resume)
+[ ] ref.barknote.top    - reference sheet / standalone list of references
+[ ] bio.barknote.top    - speaker/author bios in multiple lengths (50 / 100 / 250 words)
+[ ] letter.barknote.top - formal business letter (letterhead + block format)
+[ ] invoice.barknote.top - freelance invoice (Typst handles this really well)
+[ ] memo.barknote.top   - internal memo format
+
+
+Events / Organizations
+-----------------------
+[ ] badge.barknote.top  - event badge maker (name, pronouns, role, QR code) — generalize from KHE/Thertole work
+[ ] cert.barknote.top   - certificate generator (participation, winner, completion) — needed by every club/hackathon
+[ ] poster.barknote.top - event flyer/poster with sensible templates
+[ ] agenda.barknote.top - event schedule / run-of-show document
+
+
+Academic / CS
+--------------
+[ ] hw.barknote.top     - homework/problem set template (name, course, date header; LaTeX-quality math without LaTeX)
+[ ] notes.barknote.top  - lecture notes template (two-column, margin annotations)
+[ ] report.barknote.top - lab report / technical writeup (figures, tables, code blocks)
+[ ] ctf.barknote.top    - CTF writeup generator (challenge, category, flag, methodology, screenshots) — nobody has made a good one
+
+
+Small but Useful
+-----------------
+[ ] card.barknote.top   - business card PDF (print-ready, bleed marks)
+[ ] qr.barknote.top     - styled QR code with label/caption as a shareable graphic
+[ ] menu.barknote.top   - single-page menu (restaurant, event, catering)
+
+
+Priority Picks
+---------------
+  1. cert.barknote.top  - every club needs these; existing options are miserable
+  2. ctf.barknote.top   - nobody has made a nice one; HacKSU members would use it immediately
+
+
+Live
+-----
+[x] email.barknote.top  - email signature maker (typst + html output)
+[x] rg.barknote.top     - resume builder (typst -> pdf)
