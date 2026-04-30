@@ -25,7 +25,7 @@
 				</p>
 				<div class="hub-tags mt-4">
 					<span>Typst-powered</span>
-					<span>2 live tools</span>
+					<span>3 live tools</span>
 					<span>Actively developing</span>
 				</div>
 			</div>
@@ -62,6 +62,21 @@
 							type="button"
 							class="btn"
 							onclick={() => window.open('https://rg.barknote.top', '_blank', 'noopener,noreferrer')}
+						>
+							Launch
+						</button>
+					</article>
+
+					<article class="hub-row">
+						<div>
+							<h2 class="text-lg font-bold">Business Card Generator</h2>
+							<p class="mt-1 text-sm">A typst-based business card generator that outputs print-ready pdfs.</p>
+							<p class="hub-subdomain mt-2">business.barknote.top</p>
+						</div>
+						<button
+							type="button"
+							class="btn"
+							onclick={() => window.open('https://business.barknote.top', '_blank', 'noopener,noreferrer')}
 						>
 							Launch
 						</button>
