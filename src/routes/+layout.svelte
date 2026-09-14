@@ -4,7 +4,6 @@
 	import '@fontsource/ibm-plex-mono/latin-400.css';
 	import '@fontsource/ibm-plex-mono/latin-600.css';
 	import Hammer from '@lucide/svelte/icons/hammer';
-	import { Button } from '$lib/components/ui/button/index.js';
 	import '../app.css';
 
 	let { children } = $props();
@@ -12,21 +11,19 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<meta name="theme-color" content="#f3f0e8" />
+	<meta name="theme-color" content="#0f1714" />
 </svelte:head>
 
 <div class="site-shell">
-	<header class="border-border/70 bg-background/80 sticky top-0 z-50 border-b backdrop-blur-xl">
-		<div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
-			<a href="/" class="group flex items-center gap-3" aria-label="Toolsmith home">
-				<span class="bg-primary text-primary-foreground grid size-9 place-items-center rounded-lg transition-transform group-hover:-rotate-6">
-					<Hammer class="size-4" strokeWidth={2.4} />
-				</span>
-				<span class="text-base font-bold tracking-[-0.03em]">toolsmith<span class="text-primary">/</span></span>
+	<header class="border-border border-b bg-background">
+		<div class="mx-auto flex h-14 max-w-7xl items-center justify-between px-5 sm:px-8">
+			<a href="/" class="flex items-center gap-2.5" aria-label="Toolsmith home">
+				<Hammer class="text-primary size-4" strokeWidth={2.2} />
+				<span class="font-mono text-sm font-semibold uppercase tracking-[0.08em]">Toolsmith</span>
 			</a>
-			<nav class="flex items-center gap-1" aria-label="Primary navigation">
-				<Button variant="ghost" size="sm" href="/#tools">Tools</Button>
-				<Button variant="ghost" size="sm" href="/#roadmap">Roadmap</Button>
+			<nav class="flex items-center gap-6 font-mono text-xs uppercase tracking-[0.08em] text-muted-foreground" aria-label="Primary navigation">
+				<a class="transition-colors hover:text-primary" href="/#tools">Tools</a>
+				<a class="transition-colors hover:text-primary" href="/#roadmap">Roadmap</a>
 			</nav>
 		</div>
 	</header>

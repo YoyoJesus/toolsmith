@@ -13,8 +13,7 @@
 		href,
 		output,
 		icon: Icon,
-		repository,
-		accent = 'blue'
+		repository
 	}: {
 		number: string;
 		name: string;
@@ -24,36 +23,28 @@
 		output: string;
 		icon: Component<{ class?: string; strokeWidth?: number }>;
 		repository?: string;
-		accent?: 'blue' | 'orange' | 'green';
 	} = $props();
-
-	const accentClasses = {
-		blue: 'bg-[#3157d5]',
-		orange: 'bg-[#e06a36]',
-		green: 'bg-[#2f8064]'
-	};
 </script>
 
-<article class="group flex min-h-[22rem] flex-col overflow-hidden rounded-lg border bg-card shadow-[0_1px_0_rgba(27,30,36,0.04)] transition-[border-color,box-shadow] hover:border-foreground/60 hover:shadow-[0_5px_20px_rgba(27,30,36,0.08)]">
-	<div class={`h-1 ${accentClasses[accent]}`}></div>
-	<div class="flex items-center justify-between px-6 pt-6">
-		<span class="font-mono text-xs text-muted-foreground">{number}</span>
-		<span class="grid size-10 place-items-center rounded-md border bg-background"><Icon class="size-4" strokeWidth={1.7} /></span>
+<article class="group flex min-h-[18rem] flex-col border border-l-2 border-l-primary bg-card text-card-foreground transition-colors hover:border-primary/70 hover:border-l-primary">
+	<div class="flex items-center justify-between border-b px-5 py-4">
+		<span class="font-mono text-xs text-muted-foreground">{number} / 03</span>
+		<Badge variant="outline" class="border-border bg-transparent font-mono text-[0.7rem] text-muted-foreground">{output}</Badge>
 	</div>
-	<div class="flex flex-1 flex-col px-6 pb-6 pt-8">
-		<div class="flex items-center gap-2">
-			<h2 class="text-xl font-semibold tracking-[-0.025em]">{name}</h2>
-			<Badge variant="outline">{output}</Badge>
+	<div class="flex flex-1 flex-col p-5">
+		<div class="flex items-center gap-3">
+			<span class="grid size-9 place-items-center border border-border bg-secondary text-primary"><Icon class="size-4" strokeWidth={1.7} /></span>
+			<h2 class="text-lg font-semibold tracking-[-0.02em]">{name}</h2>
 		</div>
-		<p class="mt-3 max-w-sm text-sm leading-6 text-muted-foreground">{description}</p>
+		<p class="mt-5 max-w-sm text-[0.95rem] leading-6 text-muted-foreground">{description}</p>
 		<p class="mt-auto pt-8 font-mono text-xs text-muted-foreground">{domain}</p>
 	</div>
-	<div class="flex gap-2 border-t bg-secondary/35 p-3">
-		<Button href={href} target="_blank" rel="noreferrer" class="flex-1 justify-between">
+	<div class="flex items-center gap-2 border-t p-3">
+		<Button href={href} target="_blank" rel="noreferrer" class="flex-1 justify-between rounded-sm">
 			Open <ArrowUpRight data-icon="inline-end" />
 		</Button>
 		{#if repository}
-			<Button href={repository} target="_blank" rel="noreferrer" variant="outline" aria-label={`Contribute to ${name}`}>
+			<Button href={repository} target="_blank" rel="noreferrer" variant="ghost" class="rounded-sm text-muted-foreground hover:text-foreground" aria-label={`Contribute to ${name}`}>
 				<GitPullRequest data-icon="inline-start" /> Contribute
 			</Button>
 		{/if}

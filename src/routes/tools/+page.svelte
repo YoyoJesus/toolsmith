@@ -7,9 +7,9 @@
 	import { Button } from '$lib/components/ui/button/index.js';
 
 	const tools = [
-		{ number: '01', name: 'Email signature', description: 'Create a consistent signature and export HTML for your mail client.', href: 'https://email.toolsmith.online', domain: 'email.toolsmith.online', icon: Mail, output: 'HTML', repository: 'https://github.com/YoyoJesus/EmailSmith', accent: 'blue' as const },
-		{ number: '02', name: 'Resume builder', description: 'Enter your career details and export a clean, typeset resume.', href: 'https://resume.toolsmith.online', domain: 'resume.toolsmith.online', icon: FileText, output: 'PDF', repository: 'https://github.com/YoyoJesus/ResumeSmith', accent: 'orange' as const },
-		{ number: '03', name: 'Business cards', description: 'Create a card at the correct print dimensions and export it as a PDF.', href: 'https://card.toolsmith.online', domain: 'card.toolsmith.online', icon: CreditCard, output: 'Print PDF', accent: 'green' as const }
+		{ number: '01', name: 'Email signature', description: 'Create a consistent signature and export HTML for your mail client.', href: 'https://email.toolsmith.online', domain: 'email.toolsmith.online', icon: Mail, output: 'HTML', repository: 'https://github.com/YoyoJesus/EmailSmith' },
+		{ number: '02', name: 'Resume builder', description: 'Enter your career details and export a clean, typeset resume.', href: 'https://resume.toolsmith.online', domain: 'resume.toolsmith.online', icon: FileText, output: 'PDF', repository: 'https://github.com/YoyoJesus/ResumeSmith' },
+		{ number: '03', name: 'Business cards', description: 'Create a card at the correct print dimensions and export it as a PDF.', href: 'https://card.toolsmith.online', domain: 'card.toolsmith.online', icon: CreditCard, output: 'Print PDF' }
 	];
 </script>
 
