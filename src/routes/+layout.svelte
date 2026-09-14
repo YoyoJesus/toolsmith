@@ -3,8 +3,6 @@
 	import '@fontsource-variable/inter';
 	import '@fontsource/ibm-plex-mono/latin-400.css';
 	import '@fontsource/ibm-plex-mono/latin-600.css';
-	import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
-	import Code2 from '@lucide/svelte/icons/code-2';
 	import Hammer from '@lucide/svelte/icons/hammer';
 	import { Button } from '$lib/components/ui/button/index.js';
 	import '../app.css';
@@ -28,10 +26,7 @@
 			</a>
 			<nav class="flex items-center gap-1" aria-label="Primary navigation">
 				<Button variant="ghost" size="sm" href="/#tools">Tools</Button>
-				<Button variant="ghost" size="sm" href="/roadmap">Roadmap</Button>
-				<Button variant="outline" size="sm" href="https://github.com/YoyoJesus/toolsmith" target="_blank" rel="noreferrer" class="ml-1 hidden sm:inline-flex">
-					<Code2 data-icon="inline-start" /> Source <ArrowUpRight data-icon="inline-end" />
-				</Button>
+				<Button variant="ghost" size="sm" href="/#roadmap">Roadmap</Button>
 			</nav>
 		</div>
 	</header>

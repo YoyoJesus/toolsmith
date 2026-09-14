@@ -1,14 +1,19 @@
 <script lang="ts">
-	import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
 	import CreditCard from '@lucide/svelte/icons/credit-card';
 	import FileText from '@lucide/svelte/icons/file-text';
 	import Mail from '@lucide/svelte/icons/mail';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import ToolCard from '$lib/components/tool-card.svelte';
 
 	const tools = [
-		{ number: '01', name: 'Email signature', description: 'Build a consistent signature and copy it into your mail client.', domain: 'email.toolsmith.online', href: 'https://email.toolsmith.online', icon: Mail, output: 'HTML' },
-		{ number: '02', name: 'Resume builder', description: 'Turn your experience into a clean, typeset resume.', domain: 'resume.toolsmith.online', href: 'https://resume.toolsmith.online', icon: FileText, output: 'PDF' },
-		{ number: '03', name: 'Business cards', description: 'Make a print-ready card with the dimensions handled for you.', domain: 'card.toolsmith.online', href: 'https://card.toolsmith.online', icon: CreditCard, output: 'PDF' }
+		{ number: '01', name: 'Email signature', description: 'Build a consistent signature and copy it into your mail client.', domain: 'email.toolsmith.online', href: 'https://email.toolsmith.online', icon: Mail, output: 'HTML', repository: 'https://github.com/YoyoJesus/EmailSmith', accent: 'blue' as const },
+		{ number: '02', name: 'Resume builder', description: 'Turn your experience into a clean, typeset resume.', domain: 'resume.toolsmith.online', href: 'https://resume.toolsmith.online', icon: FileText, output: 'PDF', repository: 'https://github.com/YoyoJesus/ResumeSmith', accent: 'orange' as const },
+		{ number: '03', name: 'Business cards', description: 'Make a print-ready card with the dimensions handled for you.', domain: 'card.toolsmith.online', href: 'https://card.toolsmith.online', icon: CreditCard, output: 'PDF', accent: 'green' as const }
+	];
+
+	const roadmap = [
+		{ phase: 'Now', items: 'Improve exports, accessibility, and navigation across the three existing tools.' },
+		{ phase: 'Next', items: 'Cover letters, reference sheets, invoices, and formal letters.' },
+		{ phase: 'Later', items: 'Certificates, event badges, lab reports, notes, posters, and agendas.' }
 	];
 </script>
 
@@ -26,20 +31,22 @@
 	</section>
 
 	<section id="tools" class="border-y">
-		<div class="mx-auto max-w-7xl px-5 sm:px-8">
-			<div class="divide-y">
+		<div class="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16">
+			<div class="grid gap-4 lg:grid-cols-3">
 				{#each tools as tool}
-					<article class="group grid gap-5 py-8 sm:grid-cols-[3rem_1fr_auto] sm:items-center sm:gap-8 lg:grid-cols-[3rem_0.8fr_1fr_auto]">
-						<span class="font-mono text-xs text-muted-foreground">{tool.number}</span>
-						<div class="flex items-center gap-4">
-							<span class="grid size-10 place-items-center border bg-card"><tool.icon class="size-4" strokeWidth={1.7} /></span>
-							<div><h2 class="font-semibold">{tool.name}</h2><p class="mt-1 font-mono text-xs text-muted-foreground">{tool.output}</p></div>
-						</div>
-						<div><p class="max-w-lg text-sm leading-relaxed text-muted-foreground">{tool.description}</p><p class="mt-2 font-mono text-xs text-muted-foreground">{tool.domain}</p></div>
-						<Button href={tool.href} target="_blank" rel="noreferrer" variant="ghost" class="w-fit sm:justify-self-end">Open <ArrowUpRight data-icon="inline-end" /></Button>
-					</article>
+					<ToolCard {...tool} />
 				{/each}
 			</div>
+		</div>
+	</section>
+
+	<section id="roadmap" class="mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-20">
+		<h2 class="sr-only">Roadmap</h2>
+		<div class="grid gap-8 sm:grid-cols-[8rem_1fr_1fr_1fr]">
+			<p class="section-label pt-1">Roadmap</p>
+			{#each roadmap as item}
+				<div class="border-t pt-4"><p class="font-mono text-xs text-primary">{item.phase}</p><p class="mt-3 text-sm leading-6 text-muted-foreground">{item.items}</p></div>
+			{/each}
 		</div>
 	</section>
 </main>

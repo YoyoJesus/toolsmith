@@ -1,15 +1,15 @@
 <script lang="ts">
 	import ArrowLeft from '@lucide/svelte/icons/arrow-left';
-	import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
 	import CreditCard from '@lucide/svelte/icons/credit-card';
 	import FileText from '@lucide/svelte/icons/file-text';
 	import Mail from '@lucide/svelte/icons/mail';
+	import ToolCard from '$lib/components/tool-card.svelte';
 	import { Button } from '$lib/components/ui/button/index.js';
 
 	const tools = [
-		{ number: '01', name: 'Email signature', description: 'Create a consistent signature and export HTML for your mail client.', href: 'https://email.toolsmith.online', domain: 'email.toolsmith.online', icon: Mail, output: 'HTML + Typst' },
-		{ number: '02', name: 'Resume builder', description: 'Enter your career details and export a clean, typeset resume.', href: 'https://resume.toolsmith.online', domain: 'resume.toolsmith.online', icon: FileText, output: 'PDF' },
-		{ number: '03', name: 'Business cards', description: 'Create a card at the correct print dimensions and export it as a PDF.', href: 'https://card.toolsmith.online', domain: 'card.toolsmith.online', icon: CreditCard, output: 'Print PDF' }
+		{ number: '01', name: 'Email signature', description: 'Create a consistent signature and export HTML for your mail client.', href: 'https://email.toolsmith.online', domain: 'email.toolsmith.online', icon: Mail, output: 'HTML', repository: 'https://github.com/YoyoJesus/EmailSmith', accent: 'blue' as const },
+		{ number: '02', name: 'Resume builder', description: 'Enter your career details and export a clean, typeset resume.', href: 'https://resume.toolsmith.online', domain: 'resume.toolsmith.online', icon: FileText, output: 'PDF', repository: 'https://github.com/YoyoJesus/ResumeSmith', accent: 'orange' as const },
+		{ number: '03', name: 'Business cards', description: 'Create a card at the correct print dimensions and export it as a PDF.', href: 'https://card.toolsmith.online', domain: 'card.toolsmith.online', icon: CreditCard, output: 'Print PDF', accent: 'green' as const }
 	];
 </script>
 
@@ -22,16 +22,9 @@
 		<p class="max-w-lg text-lg leading-relaxed text-muted-foreground lg:justify-self-end">Each tool has one job. Add your content, adjust a few options, and export.</p>
 	</header>
 
-	<section class="divide-y">
+	<section class="grid gap-4 py-10 lg:grid-cols-3">
 		{#each tools as tool}
-			<article class="grid gap-5 py-8 sm:grid-cols-[3rem_1fr_auto] sm:items-center sm:gap-8">
-				<div class="font-mono text-xs text-muted-foreground">{tool.number}</div>
-				<div class="grid gap-4 md:grid-cols-[1fr_1.2fr] md:items-center">
-					<div class="flex items-center gap-3"><tool.icon class="size-5" strokeWidth={1.7} /><h2 class="text-xl font-semibold">{tool.name}</h2></div>
-					<div><p class="text-base leading-relaxed text-muted-foreground">{tool.description}</p><p class="mt-2 font-mono text-xs text-muted-foreground">{tool.domain} · {tool.output}</p></div>
-				</div>
-				<Button href={tool.href} target="_blank" rel="noreferrer" variant="outline">Open <ArrowUpRight data-icon="inline-end" /></Button>
-			</article>
+			<ToolCard {...tool} />
 		{/each}
 	</section>
 </main>
