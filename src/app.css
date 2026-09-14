@@ -61,10 +61,6 @@
 
 .site-shell { min-height: 100dvh; }
 .section-label { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); }
-.tool-card { border-color: var(--border); box-shadow: none; transition: border-color 140ms ease, background-color 140ms ease; }
-.tool-card:hover { border-color: var(--foreground); background: var(--card); }
-.rule { height: 1px; background: var(--border); }
-
 @media (prefers-reduced-motion: reduce) {
 	* { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
 }

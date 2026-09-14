@@ -5,7 +5,6 @@
 	import FileText from '@lucide/svelte/icons/file-text';
 	import Mail from '@lucide/svelte/icons/mail';
 	import { Button } from '$lib/components/ui/button/index.js';
-	import * as Card from '$lib/components/ui/card/index.js';
 
 	const tools = [
 		{ number: '01', name: 'Email signature', description: 'Create a consistent signature and export HTML for your mail client.', href: 'https://email.toolsmith.online', domain: 'email.toolsmith.online', icon: Mail, output: 'HTML + Typst' },
@@ -25,14 +24,14 @@
 
 	<section class="divide-y">
 		{#each tools as tool}
-			<Card.Root class="grid gap-5 rounded-none border-0 bg-transparent py-8 shadow-none sm:grid-cols-[3rem_1fr_auto] sm:items-center sm:gap-8">
+			<article class="grid gap-5 py-8 sm:grid-cols-[3rem_1fr_auto] sm:items-center sm:gap-8">
 				<div class="font-mono text-xs text-muted-foreground">{tool.number}</div>
-				<Card.Content class="grid gap-4 p-0 md:grid-cols-[1fr_1.2fr] md:items-center">
-					<div class="flex items-center gap-3"><tool.icon class="size-5" strokeWidth={1.7} /><Card.Title class="text-xl">{tool.name}</Card.Title></div>
-					<div><Card.Description class="text-base leading-relaxed">{tool.description}</Card.Description><p class="mt-2 font-mono text-xs text-muted-foreground">{tool.domain} · {tool.output}</p></div>
-				</Card.Content>
+				<div class="grid gap-4 md:grid-cols-[1fr_1.2fr] md:items-center">
+					<div class="flex items-center gap-3"><tool.icon class="size-5" strokeWidth={1.7} /><h2 class="text-xl font-semibold">{tool.name}</h2></div>
+					<div><p class="text-base leading-relaxed text-muted-foreground">{tool.description}</p><p class="mt-2 font-mono text-xs text-muted-foreground">{tool.domain} · {tool.output}</p></div>
+				</div>
 				<Button href={tool.href} target="_blank" rel="noreferrer" variant="outline">Open <ArrowUpRight data-icon="inline-end" /></Button>
-			</Card.Root>
+			</article>
 		{/each}
 	</section>
 </main>
