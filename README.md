@@ -1,4 +1,6 @@
-# sv
+# Toolsmith
+
+Hub for the Toolsmith suite of Typst-powered professional document tools.
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 

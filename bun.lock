@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "barknote",
+      "name": "toolsmith",
       "dependencies": {
         "7.css": "^0.21.1",
         "@skeletonlabs/skeleton": "^4.13.0",

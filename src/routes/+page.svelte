@@ -1,8 +1,8 @@
 <svelte:head>
-	<title>Barknote.top</title>
+	<title>Toolsmith</title>
 	<meta
 		name="description"
-		content="Barknote is a suite of Typst-powered tools for professional documents: resumes, email signatures, business cards, and more."
+		content="Toolsmith is a suite of Typst-powered tools for professional documents: resumes, email signatures, business cards, and more."
 	/>
 </svelte:head>
 
@@ -12,14 +12,14 @@
 
 		<section class="card">
 			<div class="card-header">
-				<span class="card-title">Barknote Hub</span>
+				<span class="card-title">Toolsmith Hub</span>
 			</div>
 			<div class="card-body">
 				<header class="mb-4">
 					<h1 class="text-2xl font-bold">Professional document tools, powered by Typst.</h1>
 				</header>
 				<p class="text-sm leading-relaxed">
-					Barknote is a suite of tools for building professional documents: resumes, email
+					Toolsmith is a suite of tools for building professional documents: resumes, email
 					signatures, business cards, and more. Each tool is built on Typst and outputs in
 					whatever format makes the most sense for that document.
 				</p>
@@ -41,12 +41,12 @@
 						<div>
 							<h2 class="text-lg font-bold">Email Signature Maker</h2>
 							<p class="mt-1 text-sm">A system for creating professional email signatures. Supports typst and html output.</p>
-							<p class="hub-subdomain mt-2">email.barknote.top</p>
+							<p class="hub-subdomain mt-2">email.toolsmith.online</p>
 						</div>
 						<button
 							type="button"
 							class="btn"
-							onclick={() => window.open('https://email.barknote.top', '_blank', 'noopener,noreferrer')}
+							onclick={() => window.open('https://email.toolsmith.online', '_blank', 'noopener,noreferrer')}
 						>
 							Launch
 						</button>
@@ -56,12 +56,12 @@
 						<div>
 							<h2 class="text-lg font-bold">Resume Builder</h2>
 							<p class="mt-1 text-sm">A typst-based resume builder that generates pdf output.</p>
-							<p class="hub-subdomain mt-2">rg.barknote.top</p>
+							<p class="hub-subdomain mt-2">resume.toolsmith.online</p>
 						</div>
 						<button
 							type="button"
 							class="btn"
-							onclick={() => window.open('https://rg.barknote.top', '_blank', 'noopener,noreferrer')}
+							onclick={() => window.open('https://resume.toolsmith.online', '_blank', 'noopener,noreferrer')}
 						>
 							Launch
 						</button>
@@ -71,12 +71,12 @@
 						<div>
 							<h2 class="text-lg font-bold">Business Card Generator</h2>
 							<p class="mt-1 text-sm">A typst-based business card generator that outputs print-ready pdfs.</p>
-							<p class="hub-subdomain mt-2">business.barknote.top</p>
+							<p class="hub-subdomain mt-2">card.toolsmith.online</p>
 						</div>
 						<button
 							type="button"
 							class="btn"
-							onclick={() => window.open('https://business.barknote.top', '_blank', 'noopener,noreferrer')}
+							onclick={() => window.open('https://card.toolsmith.online', '_blank', 'noopener,noreferrer')}
 						>
 							Launch
 						</button>
@@ -112,6 +112,6 @@
 	</main>
 
 	<footer class="site-footer">
-		<span>{new Date().getFullYear()} · Barknote.top</span>
+		<span>{new Date().getFullYear()} · Toolsmith</span>
 	</footer>
 </div>
