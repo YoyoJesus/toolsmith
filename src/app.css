@@ -72,17 +72,12 @@
 	text-wrap: balance;
 }
 
-.hero-grid {
-	background-image:
-		linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
-		linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
-	background-size: 56px 56px;
-	mask-image: radial-gradient(ellipse 70% 60% at 50% 35%, black 30%, transparent 75%);
-}
-
-.hero-glow {
-	background: radial-gradient(closest-side, rgb(181 220 122 / 0.16), transparent);
-	filter: blur(40px);
+.orb {
+	position: absolute;
+	border-radius: 9999px;
+	background: radial-gradient(closest-side, rgb(120 160 80 / 0.28), transparent);
+	filter: blur(30px);
+	pointer-events: none;
 }
 
 @keyframes sheet-in {

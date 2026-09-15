@@ -5,9 +5,9 @@
 	import { tools } from '$lib/tools';
 
 	const roadmap = [
-		{ phase: 'Now', status: 'bg-primary', items: 'Better exports, accessibility, and navigation across the three live tools.' },
-		{ phase: 'Next', status: 'bg-primary/50', items: 'Cover letters, reference sheets, invoices, and formal letters.' },
-		{ phase: 'Later', status: 'bg-muted-foreground/40', items: 'Certificates, event badges, lab reports, notes, posters, and agendas.' }
+		{ phase: 'Now', status: 'bg-primary', items: ['Better exports', 'Accessibility', 'Navigation'] },
+		{ phase: 'Next', status: 'bg-primary/50', items: ['Cover letters', 'Reference sheets', 'Invoices', 'Formal letters'] },
+		{ phase: 'Later', status: 'bg-muted-foreground/40', items: ['Certificates', 'Event badges', 'Lab reports', 'Notes', 'Posters', 'Agendas'] }
 	];
 </script>
 
@@ -18,28 +18,31 @@
 
 <main>
 	<section class="relative overflow-hidden">
-		<div class="hero-grid pointer-events-none absolute inset-0"></div>
-		<div class="hero-glow pointer-events-none absolute top-40 left-1/2 h-[28rem] w-[46rem] -translate-x-1/2"></div>
+		<div class="orb top-10 -left-24 size-80"></div>
+		<div class="orb top-72 left-40 size-56 opacity-70"></div>
+		<div class="orb top-24 -right-20 size-96"></div>
 
-		<div class="relative mx-auto max-w-6xl px-5 pt-20 text-center sm:px-8 sm:pt-28">
-			<h1 class="hero-title mx-auto max-w-5xl">
+		<div class="relative mx-auto grid max-w-6xl gap-10 px-5 pt-20 sm:px-8 sm:pt-28 lg:grid-cols-[1.4fr_1fr] lg:items-end lg:gap-16">
+			<h1 class="hero-title">
 				Make the document.<br /><span class="text-muted-foreground">Skip the formatting.</span>
 			</h1>
-			<p class="mx-auto mt-7 max-w-xl text-lg leading-relaxed text-muted-foreground">
-				Free, open source tools for resumes, email signatures, and business cards. Fill in your details and download a finished file.
-			</p>
-			<div class="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-				<a href="#tools" class="rounded-full bg-foreground px-6 py-3 text-[0.95rem] font-medium text-background transition-colors hover:bg-primary">
-					Pick a tool
-				</a>
-				<a
-					href="https://github.com/YoyoJesus/toolsmith"
-					target="_blank"
-					rel="noreferrer"
-					class="flex items-center gap-2 rounded-full px-5 py-3 text-[0.95rem] text-muted-foreground transition-colors hover:text-foreground"
-				>
-					<Github class="size-4" /> View the source
-				</a>
+			<div class="lg:pb-3">
+				<p class="max-w-md text-lg leading-relaxed text-muted-foreground">
+					Free, open source tools for resumes, email signatures, and business cards. Fill in your details and download a finished file.
+				</p>
+				<div class="mt-7 flex flex-wrap items-center gap-3">
+					<a href="#tools" class="rounded-full bg-primary px-6 py-3 text-[0.95rem] font-medium text-primary-foreground transition-colors hover:bg-foreground">
+						Pick a tool
+					</a>
+					<a
+						href="https://github.com/YoyoJesus/toolsmith"
+						target="_blank"
+						rel="noreferrer"
+						class="flex items-center gap-2 rounded-full border border-input px-5 py-3 text-[0.95rem] transition-colors hover:border-foreground/40 hover:bg-secondary"
+					>
+						<Github class="size-4" /> View the source
+					</a>
+				</div>
 			</div>
 		</div>
 
@@ -61,18 +64,20 @@
 	</section>
 
 	<section id="roadmap" class="mx-auto max-w-6xl scroll-mt-20 px-5 pb-24 sm:px-8 sm:pb-32">
-		<div class="rounded-3xl border bg-card/50 p-6 sm:p-10">
-			<h2 class="text-2xl font-semibold tracking-[-0.035em]">What's coming</h2>
-			<div class="mt-8 grid gap-8 sm:grid-cols-3 sm:gap-10">
-				{#each roadmap as item}
-					<div>
-						<p class="flex items-center gap-2 text-sm font-medium">
-							<span class={`size-2 rounded-full ${item.status}`}></span>{item.phase}
-						</p>
-						<p class="mt-3 text-[0.95rem] leading-relaxed text-muted-foreground">{item.items}</p>
-					</div>
-				{/each}
-			</div>
+		<h2 class="text-2xl font-semibold tracking-[-0.035em]">What's coming</h2>
+		<div class="mt-8 divide-y border-y">
+			{#each roadmap as item}
+				<div class="grid gap-4 py-6 sm:grid-cols-[8rem_1fr] sm:items-center">
+					<p class="flex items-center gap-2 text-sm font-medium">
+						<span class={`size-2 rounded-full ${item.status}`}></span>{item.phase}
+					</p>
+					<ul class="flex flex-wrap">
+						{#each item.items as entry}
+							<li class="-mr-px -mb-px border bg-card px-3 py-1.5 text-[0.95rem] text-muted-foreground">{entry}</li>
+						{/each}
+					</ul>
+				</div>
+			{/each}
 		</div>
 	</section>
 </main>
