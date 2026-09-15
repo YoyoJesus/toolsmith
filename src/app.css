@@ -65,10 +65,12 @@
 }
 
 .hero-title {
+	font-family: 'Outfit Variable', var(--font-sans);
 	font-size: clamp(2.75rem, 7.2vw, 6rem);
-	font-weight: 650;
-	line-height: 0.94;
-	letter-spacing: -0.055em;
+	font-weight: 600;
+	line-height: 0.98;
+	letter-spacing: -0.035em;
+	font-variant-ligatures: none;
 	text-wrap: balance;
 }
 

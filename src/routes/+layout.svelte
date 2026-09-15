@@ -2,6 +2,7 @@
 	import favicon from '$lib/assets/favicon.svg';
 	import '@fontsource-variable/geist';
 	import '@fontsource-variable/geist-mono';
+	import '@fontsource-variable/outfit';
 	import Hammer from '@lucide/svelte/icons/hammer';
 	import '../app.css';
 
