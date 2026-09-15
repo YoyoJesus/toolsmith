@@ -32,8 +32,10 @@
 	<footer class="border-t">
 		<div class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-8">
 			<p>© {new Date().getFullYear()} Toolsmith. Free to use.</p>
-			<div class="flex gap-5">
-				<a class="transition-colors hover:text-foreground" href="/tools">All tools</a>			</div>
+			<p>
+				Created by
+				<a class="text-foreground underline-offset-4 transition-colors hover:text-primary hover:underline" href="https://asternberg.xyz" target="_blank" rel="noreferrer">Austin Sternberg</a>
+			</p>
 		</div>
 	</footer>
 </div>
