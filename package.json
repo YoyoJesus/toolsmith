@@ -1,8 +1,29 @@
 {
 	"name": "toolsmith",
-	"private": true,
 	"version": "0.0.1",
-	"type": "module",
+	"devDependencies": {
+		"@fontsource-variable/geist": "^5.3.0",
+		"@fontsource-variable/geist-mono": "^5.3.0",
+		"@fontsource-variable/outfit": "^5.3.0",
+		"@lucide/svelte": "^1.46.0",
+		"@sveltejs/adapter-vercel": "^6.3.3",
+		"@sveltejs/kit": "^2.50.2",
+		"@sveltejs/vite-plugin-svelte": "^6.2.4",
+		"@tailwindcss/cli": "^4.2.2",
+		"@tailwindcss/postcss": "^4.2.2",
+		"autoprefixer": "^10.4.27",
+		"clsx": "^2.1.1",
+		"postcss": "^8.5.8",
+		"svelte": "^5.54.0",
+		"svelte-check": "^4.4.2",
+		"tailwind-merge": "^3.7.0",
+		"tailwind-variants": "^3.3.0",
+		"tailwindcss": "^4.2.2",
+		"tw-animate-css": "^1.4.0",
+		"typescript": "^5.9.3",
+		"vite": "^7.3.1"
+	},
+	"private": true,
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",
@@ -11,23 +32,5 @@
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
 	},
-	"devDependencies": {
-		"@sveltejs/adapter-vercel": "^6.3.3",
-		"@sveltejs/kit": "^2.50.2",
-		"@sveltejs/vite-plugin-svelte": "^6.2.4",
-		"@tailwindcss/cli": "^4.2.2",
-		"@tailwindcss/postcss": "^4.2.2",
-		"autoprefixer": "^10.4.27",
-		"postcss": "^8.5.8",
-		"svelte": "^5.54.0",
-		"svelte-check": "^4.4.2",
-		"tailwindcss": "^4.2.2",
-		"typescript": "^5.9.3",
-		"vite": "^7.3.1"
-	},
-	"dependencies": {
-		"7.css": "^0.21.1",
-		"@skeletonlabs/skeleton": "^4.13.0",
-		"@skeletonlabs/tw-plugin": "^0.4.1"
-	}
+	"type": "module"
 }
