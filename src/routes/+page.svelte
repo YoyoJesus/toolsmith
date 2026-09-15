@@ -1,5 +1,4 @@
 <script lang="ts">
-	import Github from '$lib/components/github-icon.svelte';
 	import DocStack from '$lib/components/doc-stack.svelte';
 	import ToolCard from '$lib/components/tool-card.svelte';
 	import { tools } from '$lib/tools';
@@ -28,19 +27,17 @@
 			</h1>
 			<div class="lg:pb-3">
 				<p class="max-w-md text-lg leading-relaxed text-muted-foreground">
-					Free, open source tools for resumes, email signatures, and business cards. Fill in your details and download a finished file.
+					Free tools for resumes, email signatures, and business cards. Fill in your details and download a finished file.
 				</p>
 				<div class="mt-7 flex flex-wrap items-center gap-3">
 					<a href="#tools" class="rounded-full bg-primary px-6 py-3 text-[0.95rem] font-medium text-primary-foreground transition-colors hover:bg-foreground">
 						Pick a tool
 					</a>
 					<a
-						href="https://github.com/YoyoJesus/toolsmith"
-						target="_blank"
-						rel="noreferrer"
-						class="flex items-center gap-2 rounded-full border border-input px-5 py-3 text-[0.95rem] transition-colors hover:border-foreground/40 hover:bg-secondary"
+						href="#roadmap"
+						class="rounded-full border border-input px-5 py-3 text-[0.95rem] transition-colors hover:border-foreground/40 hover:bg-secondary"
 					>
-						<Github class="size-4" /> View the source
+						See what's coming
 					</a>
 				</div>
 			</div>

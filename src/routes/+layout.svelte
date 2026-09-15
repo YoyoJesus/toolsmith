@@ -2,7 +2,6 @@
 	import favicon from '$lib/assets/favicon.svg';
 	import '@fontsource-variable/geist';
 	import '@fontsource-variable/geist-mono';
-	import Github from '$lib/components/github-icon.svelte';
 	import Hammer from '@lucide/svelte/icons/hammer';
 	import '../app.css';
 
@@ -23,16 +22,7 @@
 			</a>
 			<nav class="flex items-center gap-1 text-sm" aria-label="Primary navigation">
 				<a class="rounded-full px-3 py-1.5 text-muted-foreground transition-colors hover:text-foreground" href="/#tools">Tools</a>
-				<a class="rounded-full px-3 py-1.5 text-muted-foreground transition-colors hover:text-foreground" href="/#roadmap">Roadmap</a>
-				<a
-					class="ml-2 hidden items-center gap-2 rounded-full border bg-card px-3.5 py-1.5 font-medium transition-colors hover:border-input hover:bg-secondary sm:flex"
-					href="https://github.com/YoyoJesus/toolsmith"
-					target="_blank"
-					rel="noreferrer"
-				>
-					<Github class="size-4" /> GitHub
-				</a>
-			</nav>
+				<a class="rounded-full px-3 py-1.5 text-muted-foreground transition-colors hover:text-foreground" href="/#roadmap">Roadmap</a>			</nav>
 		</div>
 	</header>
 
@@ -40,11 +30,9 @@
 
 	<footer class="border-t">
 		<div class="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-8">
-			<p>© {new Date().getFullYear()} Toolsmith. Open source and free to use.</p>
+			<p>© {new Date().getFullYear()} Toolsmith. Free to use.</p>
 			<div class="flex gap-5">
-				<a class="transition-colors hover:text-foreground" href="/tools">All tools</a>
-				<a class="transition-colors hover:text-foreground" href="https://github.com/YoyoJesus/toolsmith" target="_blank" rel="noreferrer">Source</a>
-			</div>
+				<a class="transition-colors hover:text-foreground" href="/tools">All tools</a>			</div>
 		</div>
 	</footer>
 </div>
