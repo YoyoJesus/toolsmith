@@ -11,19 +11,19 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<meta name="theme-color" content="#0f1714" />
+	<meta name="theme-color" content="#0d120f" />
 </svelte:head>
 
 <div class="site-shell">
-	<header class="border-border border-b bg-background">
-		<div class="mx-auto flex h-14 max-w-7xl items-center justify-between px-5 sm:px-8">
-			<a href="/" class="flex items-center gap-2.5" aria-label="Toolsmith home">
-				<Hammer class="text-primary size-4" strokeWidth={2.2} />
-				<span class="font-mono text-sm font-semibold uppercase tracking-[0.08em]">Toolsmith</span>
+	<header class="border-b bg-background text-foreground">
+		<div class="mx-auto flex h-16 max-w-7xl items-stretch justify-between border-x px-0">
+			<a href="/" class="flex items-center gap-3 px-5 sm:px-7" aria-label="Toolsmith home">
+				<span class="grid size-8 place-items-center bg-primary text-primary-foreground"><Hammer class="size-4" strokeWidth={2.4} /></span>
+				<span class="text-base font-bold tracking-[-0.035em]">toolsmith<span class="text-primary">/</span></span>
 			</a>
-			<nav class="flex items-center gap-6 font-mono text-xs uppercase tracking-[0.08em] text-muted-foreground" aria-label="Primary navigation">
-				<a class="transition-colors hover:text-primary" href="/#tools">Tools</a>
-				<a class="transition-colors hover:text-primary" href="/#roadmap">Roadmap</a>
+			<nav class="flex items-stretch text-sm font-medium" aria-label="Primary navigation">
+				<a class="flex items-center border-l px-5 transition-colors hover:bg-primary hover:text-primary-foreground sm:px-7" href="/#tools">Tools</a>
+				<a class="flex items-center border-l px-5 transition-colors hover:bg-primary hover:text-primary-foreground sm:px-7" href="/#roadmap">Roadmap</a>
 			</nav>
 		</div>
 	</header>
