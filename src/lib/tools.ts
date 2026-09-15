@@ -27,6 +27,7 @@ export const tools = [
 		domain: 'card.toolsmith.online',
 		href: 'https://card.toolsmith.online',
 		icon: CreditCard,
-		output: 'Print PDF'
+		output: 'Print PDF',
+		repository: 'https://github.com/YoyoJesus/CardSmith'
 	}
 ];
