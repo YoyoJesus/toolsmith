@@ -1,21 +1,17 @@
 <script lang="ts">
 	import type { Component } from 'svelte';
 	import ArrowUpRight from '@lucide/svelte/icons/arrow-up-right';
-	import GitPullRequest from '@lucide/svelte/icons/git-pull-request';
-	import { Button } from '$lib/components/ui/button/index.js';
+	import Github from '$lib/components/github-icon.svelte';
 
 	let {
-		number,
 		name,
 		description,
 		domain,
 		href,
 		output,
 		icon: Icon,
-		repository,
-		tone = 'paper'
+		repository
 	}: {
-		number: string;
 		name: string;
 		description: string;
 		domain: string;
@@ -23,34 +19,44 @@
 		output: string;
 		icon: Component<{ class?: string; strokeWidth?: number }>;
 		repository?: string;
-		tone?: 'paper' | 'green';
 	} = $props();
-
-	const toneClasses = {
-		paper: 'bg-[#f2f0e9] text-[#151515] border-[#f2f0e9]',
-		green: 'bg-[#b7dc75] text-[#10150f] border-[#b7dc75]'
-	};
 </script>
 
-<article class={`group flex min-h-[20rem] flex-col border transition-transform duration-200 hover:-translate-y-1 ${toneClasses[tone]}`}>
-	<div class="flex items-center justify-between border-b border-black/25 px-6 py-4">
-		<span class="font-mono text-xs text-black/55">{number} / 03</span>
-		<span class="font-mono text-xs uppercase tracking-[0.08em] text-black/55">{output}</span>
+<article class="group relative flex flex-col rounded-2xl border bg-card p-6 transition-colors hover:border-input">
+	<div class="flex items-center justify-between">
+		<span class="grid size-11 place-items-center rounded-xl bg-secondary text-primary ring-1 ring-white/5">
+			<Icon class="size-5" strokeWidth={1.8} />
+		</span>
+		<span class="rounded-full border px-2.5 py-0.5 text-xs text-muted-foreground">{output}</span>
 	</div>
-	<div class="flex flex-1 flex-col p-6">
-		<Icon class="size-7" strokeWidth={1.6} />
-		<h2 class="mt-8 text-3xl font-semibold tracking-[-0.045em]">{name}</h2>
-		<p class="mt-3 max-w-sm text-base leading-6 text-black/65">{description}</p>
-		<p class="mt-auto pt-8 font-mono text-xs text-black/55">{domain}</p>
-	</div>
-	<div class="flex items-center gap-1 border-t border-black/25 p-2">
-		<Button href={href} target="_blank" rel="noreferrer" class="flex-1 justify-between bg-[#151515] text-[#f2f0e9] hover:bg-white hover:text-black">
-			Open <ArrowUpRight data-icon="inline-end" />
-		</Button>
+	<h3 class="mt-6 text-xl font-semibold tracking-[-0.025em]">
+		<a {href} target="_blank" rel="noreferrer" class="after:absolute after:inset-0 after:rounded-2xl focus-visible:outline-none">
+			{name}
+		</a>
+	</h3>
+	<p class="mt-2 text-[0.95rem] leading-relaxed text-muted-foreground">{description}</p>
+	<div class="mt-8 flex items-center justify-between gap-3 border-t pt-4 text-sm">
+		<span class="flex items-center gap-1.5 font-mono text-xs text-muted-foreground transition-colors group-hover:text-foreground">
+			{domain}
+			<ArrowUpRight class="size-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+		</span>
 		{#if repository}
-			<Button href={repository} target="_blank" rel="noreferrer" variant="ghost" class="text-black/60 hover:bg-black/10 hover:text-black" aria-label={`Contribute to ${name}`}>
-				<GitPullRequest data-icon="inline-start" /> Contribute
-			</Button>
+			<a
+				href={repository}
+				target="_blank"
+				rel="noreferrer"
+				class="relative z-10 flex items-center gap-1.5 rounded-full px-2 py-1 text-xs text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+				aria-label={`Source code for ${name}`}
+			>
+				<Github class="size-3.5" /> Source
+			</a>
 		{/if}
 	</div>
 </article>
+
+<style>
+	article:has(h3 a:focus-visible) {
+		outline: 2px solid var(--ring);
+		outline-offset: 3px;
+	}
+</style>
