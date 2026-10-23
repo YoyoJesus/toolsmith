@@ -4,9 +4,8 @@
 	import { tools } from '$lib/tools';
 
 	const roadmap = [
-		{ phase: 'Now', status: 'bg-primary', items: ['Better exports', 'Accessibility', 'Navigation'] },
-		{ phase: 'Next', status: 'bg-primary/50', items: ['Project reports', 'Event certificates', 'Event badges'] },
-		{ phase: 'Later', status: 'bg-muted-foreground/40', items: ['Cover letters', 'Reference sheets', 'Invoices', 'Formal letters', 'Lab reports', 'Notes', 'Posters', 'Agendas'] }
+		{ phase: 'Coming next', status: 'bg-primary', items: ['Project reports', 'Event certificates', 'Event badges'] },
+		{ phase: 'Further ahead', status: 'bg-muted-foreground/40', items: ['Cover letters', 'Reference sheets', 'Invoices', 'Formal letters', 'Lab reports', 'Notes', 'Posters', 'Agendas'] }
 	];
 </script>
 
@@ -63,7 +62,7 @@
 
 	<section id="roadmap" class="mx-auto max-w-6xl scroll-mt-20 px-5 pb-24 sm:px-8 sm:pb-32">
 		<h2 class="text-2xl font-semibold tracking-[-0.035em]">What's coming</h2>
-		<p class="mt-3 max-w-xl leading-relaxed text-muted-foreground">Project reports and event essentials are next in the workshop, alongside improvements to the tools you already use.</p>
+		<p class="mt-3 max-w-xl leading-relaxed text-muted-foreground">Project reports, event certificates, and event badges are up next. More tools for work, study, and everyday documents are planned further ahead.</p>
 		<div class="mt-8 divide-y border-y">
 			{#each roadmap as item}
 				<div class="grid gap-4 py-6 sm:grid-cols-[8rem_1fr] sm:items-center">
