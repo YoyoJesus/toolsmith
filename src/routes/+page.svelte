@@ -48,6 +48,20 @@
 		</div>
 	</section>
 
+	<section aria-label="Overview video" class="mx-auto max-w-6xl px-5 pt-16 sm:px-8 sm:pt-20">
+		<video
+			class="aspect-video w-full rounded-2xl border bg-card"
+			controls
+			playsinline
+			preload="none"
+			poster="/video/toolsmith-overview.jpg"
+			aria-label="Toolsmith overview: a walkthrough of ResumeSmith, EmailSmith, and CardSmith"
+		>
+			<source src="/video/toolsmith-overview.mp4" type="video/mp4" />
+			<track kind="captions" src="/video/toolsmith-overview.vtt" srclang="en" label="English" />
+		</video>
+	</section>
+
 	<section id="tools" class="mx-auto max-w-6xl scroll-mt-20 px-5 pt-10 pb-20 sm:px-8 sm:pb-28">
 		<div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
 			<h2 class="max-w-md text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">One job per tool, done properly.</h2>
