@@ -1,0 +1,253 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.890
+Resumes, email signatures, business cards.
+
+00:00:02.890 --> 00:00:09.300
+Most people need these documents, and a lot of the time spent on them goes to margins, fonts, and spacing.
+
+00:00:10.250 --> 00:00:14.281
+Toolsmith is a set of free tools that takes that part off your plate.
+
+00:00:14.281 --> 00:00:18.780
+You fill in your details, adjust a few options, and download a finished file.
+
+00:00:19.730 --> 00:00:21.100
+Each tool does one job.
+
+00:00:21.100 --> 00:00:22.649
+Right now there are three:
+
+00:00:22.649 --> 00:00:26.820
+a resume builder, an email signature maker, and a business card maker.
+
+00:00:28.763 --> 00:00:34.011
+Each one has its own address on toolsmith.online, and you don't need an account to use them.
+
+00:00:34.011 --> 00:00:36.863
+The source code for all three is public on GitHub.
+
+00:00:37.813 --> 00:00:41.406
+To show how they work, we'll follow one person through all three.
+
+00:00:41.406 --> 00:00:47.543
+Jordan Reyes is a made-up product designer from Cleveland who needs a resume, a signature, and a business card.
+
+00:00:51.693 --> 00:00:55.326
+We'll start with ResumeSmith, at resume.toolsmith.online.
+
+00:00:55.326 --> 00:00:59.023
+The form is on the left, and the document is on the right.
+
+00:01:00.726 --> 00:01:02.962
+As Jordan types, the preview recompiles.
+
+00:01:02.962 --> 00:01:08.831
+You don't have to export anything to see how the page looks, because this is the typeset document itself.
+
+00:01:10.026 --> 00:01:11.899
+Each section has its own tab.
+
+00:01:11.899 --> 00:01:17.646
+Experience holds your jobs, with dates and bullet points, and you add them one at a time.
+
+00:01:19.494 --> 00:01:22.415
+If you already have a resume, you don't have to retype it.
+
+00:01:22.415 --> 00:01:25.034
+Import takes a PDF, a Word document, or a text file.
+
+00:01:25.034 --> 00:01:28.458
+It reads the file in your browser first and shows you what it found.
+
+00:01:28.458 --> 00:01:30.674
+Nothing goes to the AI until you click send.
+
+00:01:31.624 --> 00:01:32.904
+Then it fills in the form.
+
+00:01:37.510 --> 00:01:42.338
+Fields filled in this way are highlighted in purple, so you know to check them.
+
+00:01:42.338 --> 00:01:45.210
+Fullscreen gives you a closer look at the page.
+
+00:01:47.061 --> 00:01:50.829
+The Layout tab controls the order of your sections.
+
+00:01:50.829 --> 00:01:56.001
+Jordan has more to show from work than school, so Experience moves up.
+
+00:01:56.951 --> 00:02:01.711
+Fonts are set separately for headings and body text, and you can adjust the sizes too.
+
+00:02:03.559 --> 00:02:08.166
+Colors work the same way, for the header, text, accent, and links.
+
+00:02:08.166 --> 00:02:10.679
+Each change shows up in the preview.
+
+00:02:12.592 --> 00:02:19.461
+Underneath all of this is Typst, a typesetting system that handles the spacing and layout.
+
+00:02:19.461 --> 00:02:26.482
+The Code view shows the source for your resume, and you can download it to edit on your own.
+
+00:02:27.432 --> 00:02:31.424
+Tailor to job helps you aim a resume at a specific role.
+
+00:02:31.424 --> 00:02:34.916
+You search for an occupation from O*NET, the U.S.
+
+00:02:34.916 --> 00:02:37.625
+Department of Labor's occupation data.
+
+00:02:37.625 --> 00:02:39.692
+Then the AI suggests changes.
+
+00:02:41.545 --> 00:02:48.465
+You see the before and after for each suggestion, and nothing changes until you choose what to apply.
+
+00:02:50.993 --> 00:02:53.935
+If you need an academic CV, switch modes at the top.
+
+00:02:53.935 --> 00:02:57.783
+It uses a multi-page template with running headers and page numbers.
+
+00:03:00.026 --> 00:03:03.044
+When it looks right, Download PDF gives you the file.
+
+00:03:03.044 --> 00:03:08.510
+The More menu has the Typst source, plain text for application forms, and a backup of your data.
+
+00:03:08.510 --> 00:03:12.496
+Your resume is saved in this browser, and you can delete it from here.
+
+00:03:13.446 --> 00:03:14.833
+And here's Jordan's resume.
+
+00:03:14.833 --> 00:03:16.066
+One page, ready to send.
+
+00:03:21.646 --> 00:03:23.552
+Next is the email signature.
+
+00:03:23.552 --> 00:03:29.476
+EmailSmith works the same way, with a form on the left and a live preview on the right.
+
+00:03:30.679 --> 00:03:34.899
+Jordan adds a name, pronouns, a role, and a company, and the signature builds as they type.
+
+00:03:36.749 --> 00:03:39.642
+You can upload a photo and add contact details.
+
+00:03:39.642 --> 00:03:40.997
+Notice the yellow box.
+
+00:03:40.997 --> 00:03:48.199
+Gmail and Outlook usually block embedded photos, so the tool warns you and points you to a hosted image link instead.
+
+00:03:50.082 --> 00:03:57.502
+The Social tab takes a username or a full link for each profile, plus an optional action link, like Book a meeting.
+
+00:03:59.815 --> 00:04:04.595
+Layout switches between horizontal and stacked, and you can change the divider.
+
+00:04:06.447 --> 00:04:07.677
+Then fonts and colors.
+
+00:04:07.677 --> 00:04:14.947
+The font list sticks to common web-safe fonts, so the signature has a better chance of looking the same for the person reading it.
+
+00:04:17.547 --> 00:04:27.442
+Signatures don't look the same everywhere, so the preview can approximate dark mode, blocked images, and classic Outlook.
+
+00:04:27.442 --> 00:04:32.267
+It's a quick way to spot problems before you send anything.
+
+00:04:34.914 --> 00:04:37.313
+You can keep more than one signature.
+
+00:04:37.313 --> 00:04:42.110
+Jordan duplicates this one for freelance work and can switch between them.
+
+00:04:42.110 --> 00:04:48.464
+Export saves a signature to a file, so you can move it to another browser or share it with a team.
+
+00:04:49.414 --> 00:04:52.195
+Copy signature puts it on your clipboard, ready to paste.
+
+00:04:52.195 --> 00:04:55.904
+There are short setup steps for Gmail, Outlook, Apple Mail, and Thunderbird.
+
+00:04:58.447 --> 00:05:03.217
+If you need something else, the More menu has raw HTML, Typst source, and a PNG image.
+
+00:05:08.266 --> 00:05:10.797
+Last is CardSmith, the business card maker.
+
+00:05:10.797 --> 00:05:15.036
+It's the same idea, with the form on the left and the card on the right.
+
+00:05:17.299 --> 00:05:20.259
+Jordan's name, title, and company go in first.
+
+00:05:22.461 --> 00:05:24.998
+Contact details and social profiles come next.
+
+00:05:24.998 --> 00:05:29.301
+For social accounts you only need the username, and CardSmith builds the link.
+
+00:05:31.153 --> 00:05:32.776
+There are four layouts:
+
+00:05:32.776 --> 00:05:36.163
+Accent Bar, Classic, Centered, and Header Block.
+
+00:05:41.267 --> 00:05:42.197
+And three sizes:
+
+00:05:42.197 --> 00:05:44.347
+US standard, EU standard, and square.
+
+00:05:46.429 --> 00:05:47.129
+Then the colors.
+
+00:05:47.129 --> 00:05:49.449
+You can set the accent, the text, and the background.
+
+00:05:51.591 --> 00:05:56.941
+Like the resume builder, there's a Code view with the Typst source behind the card.
+
+00:05:58.793 --> 00:06:04.823
+Download PDF gives you a file at the exact size of the card, and the Typst source is available here too.
+
+00:06:06.675 --> 00:06:07.775
+And that's Jordan's card.
+
+00:06:13.875 --> 00:06:16.598
+That's the set today, and more are on the way.
+
+00:06:16.598 --> 00:06:20.505
+Project reports, event certificates, and event badges are up next.
+
+00:06:22.353 --> 00:06:28.937
+Further ahead are cover letters, reference sheets, invoices, formal letters, lab reports, notes, posters, and agendas.
+
+00:06:28.937 --> 00:06:30.722
+Each one gets the same approach:
+
+00:06:30.722 --> 00:06:32.173
+one tool for one document.
+
+00:06:33.123 --> 00:06:39.483
+The code for the current tools is on GitHub, so if something's missing or broken, you can open an issue or contribute.
+
+00:06:41.335 --> 00:06:44.778
+Toolsmith is free to use at toolsmith.online.
+
+00:06:44.778 --> 00:06:49.215
+Pick a tool, fill in your details, and download your file.
+
+00:06:49.215 --> 00:06:50.745
+Thanks for watching.
