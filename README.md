@@ -2,6 +2,8 @@
 
 Hub for the Toolsmith suite of Typst-powered professional document tools.
 
+![Toolsmith homepage with the smithy illustration and document tools](docs/homepage.webp)
+
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
 ## Creating a project
