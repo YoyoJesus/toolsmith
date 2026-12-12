@@ -214,11 +214,6 @@ article p {
 	letter-spacing: 0.06em;
 	color: #f5ae85;
 }
-.meta a:last-child {
-	margin-left: auto;
-	text-decoration: underline;
-	text-underline-offset: 4px;
-}
 footer {
 	border-top: 1px solid #583748;
 	padding: 24px 0 34px;
@@ -255,9 +250,6 @@ dialog {
 	}
 	.meta {
 		flex-wrap: wrap;
-	}
-	.meta a:last-child {
-		margin: 0;
 	}
 	.hero {
 		min-height: 580px;
@@ -318,9 +310,6 @@ dialog {
 	}
 	h3 {
 		font-size: 26px;
-	}
-	.meta a:last-child {
-		margin-left: auto;
 	}
 	footer {
 		display: block;
@@ -397,10 +386,16 @@ dialog {
 }
 #tools .source {
 	position: relative;
-	color: #d2bbc7;
-	text-underline-offset: 4px;
+	display: grid;
+	place-items: center;
+	width: 44px;
+	height: 44px;
 	margin-left: auto;
-	padding: 10px 0;
+	margin-right: -12px;
+	color: #d2bbc7;
+}
+#tools .source:is(:hover, :focus-visible) {
+	color: var(--primary);
 }
 #tools .meta span {
 	color: #c8acb8;
@@ -503,11 +498,16 @@ dialog {
 	#tools .open {
 		font-size: 15px;
 	}
-	#tools .meta {
-		gap: 6px;
+	#tools p {
+		margin-bottom: 12px;
 	}
-	#tools .source {
-		font-size: 13px;
+	#tools .meta {
+		display: grid;
+		grid-template-columns: 1fr auto;
+		row-gap: 0;
+	}
+	#tools .meta span {
+		grid-area: 1 / 1 / 2 / -1;
 	}
 }
 @media (max-width: 850px) {
@@ -544,16 +544,8 @@ dialog {
 		grid-template-columns: repeat(2, 1fr);
 	}
 }
-@media (min-width: 851px) and (max-width: 1000px), (max-width: 360px) {
-	#tools .meta {
-		display: grid;
-		grid-template-columns: 1fr auto;
-		gap: 0 6px;
-	}
-	#tools .source {
-		grid-column: 1;
-		margin: 0;
-		justify-self: start;
-		padding: 5px 0 10px;
+@media (max-width: 360px) {
+	#tools .open {
+		font-size: 15px;
 	}
 }

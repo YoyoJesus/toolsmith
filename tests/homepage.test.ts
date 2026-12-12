@@ -18,3 +18,16 @@ it('provides captions without preloading the walkthrough on page load', () => {
 	expect(body).toMatch(/<video[^>]+preload="none"/);
 	expect(body).toMatch(/<track[^>]+kind="captions"[^>]+toolsmith-overview\.vtt/);
 });
+
+it('gives each GitHub icon link a tool-specific accessible name', () => {
+	const { body } = render(Homepage);
+	for (const [name, repo] of [
+		['Resume builder', 'ResumeSmith'],
+		['Email signature', 'EmailSmith'],
+		['Business cards', 'CardSmith']
+	]) {
+		const link = body.split(`href="https://github.com/YoyoJesus/${repo}"`)[1]?.split('</a>')[0];
+		expect(link).toContain(`aria-label="Source code for ${name} on GitHub"`);
+		expect(link).toContain('<svg');
+	}
+});
