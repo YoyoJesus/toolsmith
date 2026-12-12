@@ -2,7 +2,7 @@
 	import favicon from '$lib/assets/favicon.svg';
 	import Play from '@lucide/svelte/icons/play';
 	import ToolCard from '$lib/components/tool-card.svelte';
-	import { tools, upcoming } from '$lib/tools';
+	import { documentTools, dependencyDomino, upcoming } from '$lib/tools';
 	const later = [
 		'Cover letters',
 		'Reference sheets',
@@ -23,10 +23,10 @@
 </script>
 
 <svelte:head>
-	<title>Toolsmith: document tools</title>
+	<title>Toolsmith: free tools for work and projects</title>
 	<meta
 		name="description"
-		content="Free tools for resumes, email signatures, and business cards. Project reports, event certificates, and event badges are coming next."
+		content="Build a resume, email signature, or business card, or explore project dependencies with Dependency Domino."
 	/>
 </svelte:head>
 <div class="hero">
@@ -38,12 +38,17 @@
 		<nav aria-label="Primary navigation"><a href="#tools">Tools</a><a href="#roadmap">Roadmap</a></nav>
 	</header>
 	<h1>Toolsmith</h1>
-	<p>Free tools for professional development</p>
-	<button class="watch" onclick={watch}><Play size={14} fill="currentColor" />Watch overview</button>
+	<p>Free tools for work and projects.</p>
+	<button class="watch" onclick={watch}><Play size={14} fill="currentColor" />Document tools overview</button>
 </div>
 <main>
-	<section id="tools" class="tiles" aria-label="Available tools">
-		{#each tools as tool}<ToolCard {...tool} />{/each}
+	<section id="tools" aria-label="Available tools">
+		<h2>Professional development</h2>
+		<div class="tiles">
+			{#each documentTools as tool}<ToolCard {...tool} />{/each}
+		</div>
+		<h2>Developer tools</h2>
+		<ToolCard {...dependencyDomino} />
 	</section>
 	<section id="roadmap">
 		<h2>Roadmap</h2>
@@ -65,7 +70,7 @@
 		</div>
 	</section>
 </main>
-<dialog bind:this={movie} aria-label="Toolsmith overview" onclose={() => film.pause()}>
+<dialog bind:this={movie} aria-label="Document tools overview" onclose={() => film.pause()}>
 	<button onclick={() => movie.close()}>Close</button>
 	<video
 		bind:this={film}
@@ -74,7 +79,7 @@
 		controls
 		src="/video/toolsmith-overview.mp4"
 		poster="/video/toolsmith-overview.jpg"
-		aria-label="Toolsmith overview"
+		aria-label="Document tools overview"
 	>
 		<track kind="captions" src="/video/toolsmith-overview.vtt" srclang="en" label="English" />
 	</video>

@@ -13,6 +13,15 @@ it('links to each live tool and keeps planned tools out of the launch links', ()
 	expect(roadmap).not.toContain('href=');
 });
 
+it('groups Dependency Domino separately from the document walkthrough', () => {
+	const { body } = render(Homepage);
+	const [documents, developer] = body.split('Developer tools');
+	expect(documents).toContain('Document tools overview');
+	expect(documents).not.toContain('dependency.toolsmith.online');
+	expect(developer).toContain('href="https://dependency.toolsmith.online/"');
+	expect(developer).toContain('Explore dependencies');
+});
+
 it('provides captions without preloading the walkthrough on page load', () => {
 	const { body } = render(Homepage);
 	expect(body).toMatch(/<video[^>]+preload="none"/);

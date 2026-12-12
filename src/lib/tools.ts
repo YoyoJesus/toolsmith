@@ -1,4 +1,16 @@
-export const tools = [
+import dependencies from './assets/dependencies.svg';
+
+export type Tool = {
+	name: string;
+	href: string;
+	action: string;
+	description: string;
+	output?: string;
+	repository?: string;
+	illustration?: string;
+};
+
+export const documentTools: Tool[] = [
 	{
 		name: 'Resume builder',
 		description: 'Enter your experience once and export a clean, typeset resume.',
@@ -24,6 +36,16 @@ export const tools = [
 		repository: 'https://github.com/YoyoJesus/CardSmith'
 	}
 ];
+
+export const dependencyDomino: Tool = {
+	name: 'Dependency Domino',
+	href: 'https://dependency.toolsmith.online/',
+	action: 'Explore dependencies',
+	description:
+		'Map your dependencies, check for known advisories, and see how a compromised package could affect your project.',
+	illustration: dependencies
+};
+
 export const upcoming = [
 	{ name: 'Project reports', description: 'Make a print-ready project write-up/report in seconds.', output: 'PDF' },
 	{

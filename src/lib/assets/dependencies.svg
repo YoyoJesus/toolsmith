@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 240">
+  <defs>
+    <pattern id="engrave" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0V4" stroke="#ffbb8c" stroke-width="2"/>
+    </pattern>
+    <g id="cube" stroke-width="1.7" stroke-linejoin="round">
+      <path fill="#281725" d="M0 -22 19 -11 19 11 0 22 -19 11 -19 -11Z"/>
+      <path fill="currentColor" d="M0 -22 19 -11 0 0 -19 -11Z"/>
+      <path d="M0 0 19 -11 19 11 0 22Z"/>
+    </g>
+  </defs>
+  <g fill="none">
+    <path stroke="#966882" stroke-width="1.1" d="M32 117 115 165 203 119 298 174 399 122 504 182 606 121M115 69 203 19 298 64 399 6 504 62M115 165 203 219 298 174 399 232 504 182"/>
+    <path stroke="#f1a373" stroke-width="1.7" d="M32 117 115 69 203 119 298 64 399 122 504 62 606 121"/>
+  </g>
+  <g stroke="#b982a0" color="#85526e" fill="#512c49">
+    <use href="#cube" transform="translate(115 165) scale(.6)"/>
+    <use href="#cube" transform="translate(203 19) scale(.35)"/>
+    <use href="#cube" transform="translate(203 219) scale(.35)"/>
+    <use href="#cube" transform="translate(298 174) scale(.65)"/>
+    <use href="#cube" transform="translate(399 6) scale(.5)"/>
+    <use href="#cube" transform="translate(399 232) scale(.6)"/>
+    <use href="#cube" transform="translate(504 182) scale(.45)"/>
+  </g>
+  <g stroke="#f6af7a" color="#e59968" fill="url(#engrave)">
+    <use href="#cube" transform="translate(32 117) scale(.45)"/>
+    <use href="#cube" transform="translate(115 69) scale(.75)"/>
+    <use href="#cube" transform="translate(203 119) scale(.5)"/>
+    <use href="#cube" transform="translate(298 64) scale(1.25)"/>
+    <use href="#cube" transform="translate(399 122) scale(.95)"/>
+    <use href="#cube" transform="translate(504 62) scale(.65)"/>
+    <use href="#cube" transform="translate(606 121) scale(.6)"/>
+  </g>
+</svg>
