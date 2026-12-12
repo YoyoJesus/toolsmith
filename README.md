@@ -1,6 +1,8 @@
 # Toolsmith
 
-Hub for the Toolsmith suite of Typst-powered professional document tools.
+Toolsmith brings together free document tools and [Dependency Domino](https://dependency.toolsmith.online/), a dependency graph and advisory viewer.
+
+![Toolsmith homepage with the smithy illustration, document tools, and Dependency Domino](docs/homepage.webp)
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 

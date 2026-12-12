@@ -1,0 +1,42 @@
+import { render } from 'svelte/server';
+import { expect, it } from 'vitest';
+import Homepage from '../src/routes/+page.svelte';
+
+it('links to each live tool and keeps planned tools out of the launch links', () => {
+	const { body } = render(Homepage);
+	const [live, roadmap] = body.split('id="roadmap"');
+	for (const domain of ['resume', 'email', 'card']) {
+		expect(live).toContain(`href="https://${domain}.toolsmith.online"`);
+	}
+	expect(roadmap).toContain('Project reports');
+	expect(roadmap).toContain('Agendas');
+	expect(roadmap).not.toContain('href=');
+});
+
+it('groups Dependency Domino separately from the document walkthrough', () => {
+	const { body } = render(Homepage);
+	const [documents, developer] = body.split('Developer tools');
+	expect(documents).toContain('Document tools overview');
+	expect(documents).not.toContain('dependency.toolsmith.online');
+	expect(developer).toContain('href="https://dependency.toolsmith.online/"');
+	expect(developer).toContain('Explore dependencies');
+});
+
+it('provides captions without preloading the walkthrough on page load', () => {
+	const { body } = render(Homepage);
+	expect(body).toMatch(/<video[^>]+preload="none"/);
+	expect(body).toMatch(/<track[^>]+kind="captions"[^>]+toolsmith-overview\.vtt/);
+});
+
+it('gives each GitHub icon link a tool-specific accessible name', () => {
+	const { body } = render(Homepage);
+	for (const [name, repo] of [
+		['Resume builder', 'ResumeSmith'],
+		['Email signature', 'EmailSmith'],
+		['Business cards', 'CardSmith']
+	]) {
+		const link = body.split(`href="https://github.com/YoyoJesus/${repo}"`)[1]?.split('</a>')[0];
+		expect(link).toContain(`aria-label="Source code for ${name} on GitHub"`);
+		expect(link).toContain('<svg');
+	}
+});
