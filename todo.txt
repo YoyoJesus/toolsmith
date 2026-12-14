@@ -47,3 +47,4 @@ Live
 [x] resume.toolsmith.online - resume builder (typst -> pdf)
 [x] card.toolsmith.online   - business card PDF generator (print-ready, bleed marks)
 [x] cert.toolsmith.online   - certificate generator (participation, winner, completion; CSV batch -> pdf)
+[x] project.toolsmith.online - project report generator (final, progress, student; typst -> pdf)
