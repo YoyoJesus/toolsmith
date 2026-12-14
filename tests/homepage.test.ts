@@ -5,11 +5,12 @@ import Homepage from '../src/routes/+page.svelte';
 it('links to each live tool and keeps planned tools out of the launch links', () => {
 	const { body } = render(Homepage);
 	const [live, roadmap] = body.split('id="roadmap"');
-	for (const domain of ['resume', 'email', 'card']) {
+	for (const domain of ['resume', 'email', 'card', 'cert']) {
 		expect(live).toContain(`href="https://${domain}.toolsmith.online"`);
 	}
 	expect(roadmap).toContain('Project reports');
 	expect(roadmap).toContain('Agendas');
+	expect(roadmap).not.toContain('Event certificates');
 	expect(roadmap).not.toContain('href=');
 });
 
@@ -33,7 +34,8 @@ it('gives each GitHub icon link a tool-specific accessible name', () => {
 	for (const [name, repo] of [
 		['Resume builder', 'ResumeSmith'],
 		['Email signature', 'EmailSmith'],
-		['Business cards', 'CardSmith']
+		['Business cards', 'CardSmith'],
+		['Event certificates', 'CertSmith']
 	]) {
 		const link = body.split(`href="https://github.com/YoyoJesus/${repo}"`)[1]?.split('</a>')[0];
 		expect(link).toContain(`aria-label="Source code for ${name} on GitHub"`);
