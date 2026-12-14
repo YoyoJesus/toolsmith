@@ -42,6 +42,14 @@ export const documentTools: Tool[] = [
 		action: 'Make certificates',
 		output: 'PDF',
 		repository: 'https://github.com/YoyoJesus/CertSmith'
+	},
+	{
+		name: 'Project reports',
+		description: 'Turn your project notes into a typeset final, progress, or student report.',
+		href: 'https://project.toolsmith.online',
+		action: 'Write report',
+		output: 'PDF',
+		repository: 'https://github.com/YoyoJesus/ProjectSmith'
 	}
 ];
 
@@ -55,7 +63,6 @@ export const dependencyDomino: Tool = {
 };
 
 export const upcoming = [
-	{ name: 'Project reports', description: 'Make a print-ready project write-up/report in seconds.', output: 'PDF' },
 	{
 		name: 'Event badges',
 		description: 'Create simple badges for your event with a unified design and layout.',
