@@ -26,7 +26,7 @@
 	<title>Toolsmith: free tools for work and projects</title>
 	<meta
 		name="description"
-		content="Build a resume, email signature, or business card, or explore project dependencies with Dependency Domino."
+		content="Build a resume, email signature, business card, or event certificate. Explore project dependencies with Dependency Domino."
 	/>
 </svelte:head>
 <div class="hero">

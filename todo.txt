@@ -18,7 +18,6 @@ Personal / Professional Docs
 Events / Organizations
 -----------------------
 [ ] badge.toolsmith.online  - event badge maker (name, pronouns, role, QR code) — generalize from KHE/Thertole work
-[ ] cert.toolsmith.online   - certificate generator (participation, winner, completion) — needed by every club/hackathon
 [ ] poster.toolsmith.online - event flyer/poster with sensible templates
 [ ] agenda.toolsmith.online - event schedule / run-of-show document
 
@@ -39,8 +38,7 @@ Small but Useful
 
 Priority Picks
 ---------------
-  1. cert.toolsmith.online  - every club needs these; existing options are miserable
-  2. ctf.toolsmith.online   - nobody has made a nice one; HacKSU members would use it immediately
+  1. ctf.toolsmith.online   - nobody has made a nice one; HacKSU members would use it immediately
 
 
 Live
@@ -48,3 +46,4 @@ Live
 [x] email.toolsmith.online  - email signature maker (typst + html output)
 [x] resume.toolsmith.online - resume builder (typst -> pdf)
 [x] card.toolsmith.online   - business card PDF generator (print-ready, bleed marks)
+[x] cert.toolsmith.online   - certificate generator (participation, winner, completion; CSV batch -> pdf)
