@@ -5,7 +5,7 @@
 	let { name, href, action, description, output, repository, illustration }: Tool = $props();
 </script>
 
-<article class:illustrated={illustration}>
+<article class={{ illustrated: illustration }}>
 	<h3><a {href} target="_blank" rel="noreferrer">{name}</a></h3>
 	<p>{description}</p>
 	<div class="meta">
