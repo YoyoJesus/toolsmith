@@ -1,5 +1,4 @@
 @import 'tailwindcss';
-@import 'tw-animate-css';
 
 @custom-variant dark (&:is(.dark *));
 
@@ -53,7 +52,6 @@
 	--radius-lg: calc(var(--radius) + 0.25rem);
 	--radius-xl: calc(var(--radius) + 0.5rem);
 	--font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
-	--font-mono: 'Geist Mono Variable', 'SFMono-Regular', Consolas, monospace;
 }
 
 html {
