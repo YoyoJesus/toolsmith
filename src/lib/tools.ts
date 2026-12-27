@@ -20,6 +20,13 @@ export const documentTools: Tool[] = [
 		repository: 'https://github.com/YoyoJesus/ResumeSmith'
 	},
 	{
+		name: 'Job tracker',
+		description: 'Keep track of the jobs you want, what you sent, and what is due next. Everything stays in your browser.',
+		href: 'https://jobs.toolsmith.online',
+		action: 'Track jobs',
+		output: 'CSV'
+	},
+	{
 		name: 'Email signature',
 		description: 'Make a signature to paste into your email.',
 		href: 'https://email.toolsmith.online',

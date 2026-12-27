@@ -20,7 +20,7 @@ it('gives mobile header links a 44px minimum tap height with vertically centered
 it('links to each live tool and keeps planned tools out of the launch links', () => {
 	const { body } = render(Homepage);
 	const [live, roadmap] = body.split('id="roadmap"');
-	for (const domain of ['resume', 'email', 'card', 'cert', 'project']) {
+	for (const domain of ['resume', 'email', 'card', 'cert', 'project', 'jobs']) {
 		expect(live).toContain(`href="https://${domain}.toolsmith.online"`);
 	}
 	expect(roadmap).toContain('Event badges');
