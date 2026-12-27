@@ -39,6 +39,14 @@ it('groups Dependency Domino separately from the document walkthrough', () => {
 	expect(developer).toContain('Explore dependencies');
 });
 
+it('gives the job tracker its own section', () => {
+	const { body } = render(Homepage);
+	const [documents, rest] = body.split('Job search');
+	const [jobs] = rest.split('Developer tools');
+	expect(documents).not.toContain('jobs.toolsmith.online');
+	expect(jobs).toContain('href="https://jobs.toolsmith.online"');
+});
+
 it('serves the smaller hero image to phones', () => {
 	const { body } = render(Homepage);
 	expect(body).toMatch(
