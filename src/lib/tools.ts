@@ -21,7 +21,8 @@ export const documentTools: Tool[] = [
 	},
 	{
 		name: 'Job tracker',
-		description: 'Keep track of the jobs you want, what you sent, and what is due next. Everything stays in your browser.',
+		description:
+			'Keep track of the jobs you want, what you sent, and what is due next. Everything stays in your browser.',
 		href: 'https://jobs.toolsmith.online',
 		action: 'Track jobs',
 		output: 'CSV'
