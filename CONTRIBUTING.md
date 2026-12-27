@@ -12,7 +12,7 @@ This repository is the hub at [toolsmith.online](https://toolsmith.online). Bugs
 - Event certificates: [CertSmith](https://github.com/YoyoJesus/CertSmith)
 - Project reports: [ProjectSmith](https://github.com/YoyoJesus/ProjectSmith)
 
-Dependency Domino has no repository linked from the site, so report its problems here.
+Report [Dependency Domino](https://github.com/HappyCoderHackathons/Dependency-Domino/issues) bugs in its own repository. It is not accepting code contributions, so please do not open PRs there. Problems with how this site links to or describes it belong here.
 
 ## Before you start
 

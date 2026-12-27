@@ -18,3 +18,6 @@ contact_links:
   - name: Project reports
     url: https://github.com/YoyoJesus/ProjectSmith/issues
     about: Report bugs or suggest features for this tool in its own repository.
+  - name: Dependency Domino
+    url: https://github.com/HappyCoderHackathons/Dependency-Domino/issues
+    about: Report bugs in its own repository. It is not accepting code contributions.
