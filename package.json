@@ -7,7 +7,7 @@
 		"@fontsource/dm-serif-display": "^5.3.1",
 		"@lucide/svelte": "^1.96.0",
 		"@sveltejs/adapter-vercel": "^6.3.5",
-		"@sveltejs/kit": "^2.70.4",
+		"@sveltejs/kit": "^3.7.0",
 		"@sveltejs/vite-plugin-svelte": "^6.2.4",
 		"@tailwindcss/postcss": "^4.3.5",
 		"postcss": "^8.5.35",
