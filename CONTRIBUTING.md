@@ -11,6 +11,7 @@ This repository is the hub at [toolsmith.online](https://toolsmith.online). Bugs
 - Business cards: [CardSmith](https://github.com/YoyoJesus/CardSmith)
 - Event certificates: [CertSmith](https://github.com/YoyoJesus/CertSmith)
 - Project reports: [ProjectSmith](https://github.com/YoyoJesus/ProjectSmith)
+- Job tracker: [JobSmith](https://github.com/YoyoJesus/JobSmith)
 
 Report [Dependency Domino](https://github.com/HappyCoderHackathons/Dependency-Domino/issues) bugs in its own repository. It is not accepting code contributions, so please do not open PRs there. Problems with how this site links to or describes it belong here.
 
