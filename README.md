@@ -6,6 +6,8 @@ Toolsmith brings together free document tools and [Dependency Domino](https://de
 
 ## Develop
 
+You need [Bun](https://bun.sh/) and Node.js 22.
+
 ```sh
 bun install
 bun run dev
@@ -17,3 +19,11 @@ bun run dev
 bun run build
 bun run preview
 ```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and the [Code of Conduct](CODE_OF_CONDUCT.md). Bugs in a specific tool belong in that tool's repository, listed in the contributing guide.
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE).
