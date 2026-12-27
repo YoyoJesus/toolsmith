@@ -1,6 +1,8 @@
 import { parse } from 'postcss';
+import { createRawSnippet } from 'svelte';
 import { render } from 'svelte/server';
 import { expect, it, vi } from 'vitest';
+import Layout from '../src/routes/+layout.svelte';
 import Homepage from '../src/routes/+page.svelte';
 
 it('gives mobile header links a 44px minimum tap height with vertically centered text', async () => {
@@ -73,4 +75,12 @@ it('gives each GitHub icon link a tool-specific accessible name', () => {
 		expect(link).toContain(`aria-label="Source code for ${name} on GitHub"`);
 		expect(link).toContain('<svg');
 	}
+});
+
+it('links to SmithUI from the footer only', () => {
+	const href = 'href="https://github.com/YoyoJesus/SmithUI"';
+	const children = createRawSnippet(() => ({ render: () => '<main></main>' }));
+	const footer = render(Layout, { props: { children } }).body.split('<footer')[1];
+	expect(footer).toContain(href);
+	expect(render(Homepage).body).not.toContain(href);
 });
