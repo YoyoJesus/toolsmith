@@ -49,7 +49,7 @@ bun run lint
 bun run build
 ```
 
-On Windows, if `lint` flags files you did not touch (CRLF), run `bun run format` and commit only your files.
+On Windows, if `lint` flags files you did not touch (CRLF), run `bun run format` and commit only your files. If `build` ends with an `EPERM` symlink error, turn on Windows Developer Mode or rely on the CI build and say so in the PR.
 
 - One problem per PR. Unrelated refactors and second fixes go in their own PRs.
 - Show that it works: how you found the problem, what you checked, and what you saw. "Tests pass" alone is not enough.
