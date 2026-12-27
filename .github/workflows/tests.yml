@@ -4,17 +4,21 @@ on:
   pull_request:
     branches:
       - main
+  push:
+    branches:
+      - main
 
 permissions:
   contents: read
 
 concurrency:
-  group: tests-${{ github.workflow }}-${{ github.event.pull_request.number }}
+  group: tests-${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
   cancel-in-progress: true
 
 jobs:
   commit-messages:
     name: Commit messages
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
 
     steps:
