@@ -14,5 +14,6 @@
 {@render children()}
 <footer>
 	<p>© {new Date().getFullYear()} Toolsmith. Free to use.</p>
+	<p>Shared components: <a href="https://github.com/YoyoJesus/SmithUI" target="_blank" rel="noreferrer">SmithUI</a></p>
 	<p>Created by <a href="https://asternberg.xyz" target="_blank" rel="noreferrer">Austin Sternberg</a></p>
 </footer>
