@@ -13,7 +13,7 @@ export type Tool = {
 export const documentTools: Tool[] = [
 	{
 		name: 'Resume builder',
-		description: 'Enter your experience once and export a clean, typeset resume.',
+		description: 'Turn your experience into a clean resume.',
 		href: 'https://resume.toolsmith.online',
 		action: 'Build resume',
 		output: 'PDF',
@@ -21,7 +21,7 @@ export const documentTools: Tool[] = [
 	},
 	{
 		name: 'Email signature',
-		description: 'Build a consistent signature and paste it straight into your mail client.',
+		description: 'Make a signature to paste into your email.',
 		href: 'https://email.toolsmith.online',
 		action: 'Create signature',
 		output: 'HTML',
@@ -29,7 +29,7 @@ export const documentTools: Tool[] = [
 	},
 	{
 		name: 'Business cards',
-		description: 'Make a print-ready card with bleed and dimensions handled for you.',
+		description: 'Design a print-ready card.',
 		href: 'https://card.toolsmith.online',
 		action: 'Design card',
 		output: 'PDF',
@@ -37,7 +37,7 @@ export const documentTools: Tool[] = [
 	},
 	{
 		name: 'Event certificates',
-		description: 'Make participation, winner, or completion certificates, one at a time or from a CSV.',
+		description: 'Make one, or a batch from a CSV.',
 		href: 'https://cert.toolsmith.online',
 		action: 'Make certificates',
 		output: 'PDF',
@@ -45,7 +45,7 @@ export const documentTools: Tool[] = [
 	},
 	{
 		name: 'Project reports',
-		description: 'Turn your project notes into a typeset final, progress, or student report.',
+		description: 'Turn your notes into a typeset report.',
 		href: 'https://project.toolsmith.online',
 		action: 'Write report',
 		output: 'PDF',
@@ -57,8 +57,7 @@ export const dependencyDomino: Tool = {
 	name: 'Dependency Domino',
 	href: 'https://dependency.toolsmith.online/',
 	action: 'Explore dependencies',
-	description:
-		'Map your dependencies, check for known advisories, and see how a compromised package could affect your project.',
+	description: 'See how a compromised package could affect your project.',
 	illustration: dependencies
 };
 
