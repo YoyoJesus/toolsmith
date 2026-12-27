@@ -58,7 +58,8 @@ export const jobTracker: Tool = {
 	description: 'Track applications, deadlines, and what you sent.',
 	href: 'https://jobs.toolsmith.online',
 	action: 'Track jobs',
-	output: 'CSV'
+	output: 'CSV',
+	repository: 'https://github.com/YoyoJesus/JobSmith'
 };
 
 export const dependencyDomino: Tool = {

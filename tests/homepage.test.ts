@@ -69,7 +69,8 @@ it('gives each GitHub icon link a tool-specific accessible name', () => {
 		['Email signature', 'EmailSmith'],
 		['Business cards', 'CardSmith'],
 		['Event certificates', 'CertSmith'],
-		['Project reports', 'ProjectSmith']
+		['Project reports', 'ProjectSmith'],
+		['Job tracker', 'JobSmith']
 	]) {
 		const link = body.split(`href="https://github.com/YoyoJesus/${repo}"`)[1]?.split('</a>')[0];
 		expect(link).toContain(`aria-label="Source code for ${name} on GitHub"`);
