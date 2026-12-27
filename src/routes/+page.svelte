@@ -30,7 +30,10 @@
 	/>
 </svelte:head>
 <div class="hero">
-	<img class="landscape" src="/forge.webp" alt="" fetchpriority="high" />
+	<picture>
+		<source media="(max-width: 600px)" srcset="/forge-small.webp" />
+		<img class="landscape" src="/forge.webp" alt="" fetchpriority="high" />
+	</picture>
 	<header>
 		<a class="logo" href="/" aria-label="Toolsmith home">
 			<img src={favicon} alt="" width="40" height="28" />Toolsmith

@@ -39,6 +39,13 @@ it('groups Dependency Domino separately from the document walkthrough', () => {
 	expect(developer).toContain('Explore dependencies');
 });
 
+it('serves the smaller hero image to phones', () => {
+	const { body } = render(Homepage);
+	expect(body).toMatch(
+		/<picture><source media="\(max-width: 600px\)" srcset="\/forge-small\.webp"\/?>\s*<img[^>]+src="\/forge\.webp"/
+	);
+});
+
 it('provides captions without preloading the walkthrough on page load', () => {
 	const { body } = render(Homepage);
 	expect(body).toMatch(/<video[^>]+preload="none"/);
