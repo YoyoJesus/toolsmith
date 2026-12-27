@@ -1,6 +1,21 @@
+import { parse } from 'postcss';
 import { render } from 'svelte/server';
-import { expect, it } from 'vitest';
+import { expect, it, vi } from 'vitest';
 import Homepage from '../src/routes/+page.svelte';
+
+it('gives mobile header links a 44px minimum tap height with vertically centered text', async () => {
+	const { readFileSync } = await vi.importActual<{ readFileSync(path: string, encoding: 'utf8'): string }>('node:fs');
+	const declarations: Record<string, string> = {};
+	parse(readFileSync('src/app.css', 'utf8')).walkAtRules('media', (media) => {
+		if (media.params !== '(max-width: 850px)') return;
+		media.walkRules('header nav a', (rule) => {
+			rule.walkDecls((decl) => {
+				declarations[decl.prop] = decl.value;
+			});
+		});
+	});
+	expect(declarations).toMatchObject({ display: 'flex', 'align-items': 'center', 'min-height': '44px' });
+});
 
 it('links to each live tool and keeps planned tools out of the launch links', () => {
 	const { body } = render(Homepage);

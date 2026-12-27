@@ -272,6 +272,11 @@ dialog {
 		gap: 17px;
 		font-size: 14px;
 	}
+	header nav a {
+		display: flex;
+		align-items: center;
+		min-height: 44px;
+	}
 	.hero {
 		overflow: hidden;
 		height: calc(320px + 44vw);
