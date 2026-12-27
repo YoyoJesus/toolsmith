@@ -53,6 +53,14 @@ export const documentTools: Tool[] = [
 	}
 ];
 
+export const jobTracker: Tool = {
+	name: 'Job tracker',
+	description: 'Track applications, deadlines, and what you sent.',
+	href: 'https://jobs.toolsmith.online',
+	action: 'Track jobs',
+	output: 'CSV'
+};
+
 export const dependencyDomino: Tool = {
 	name: 'Dependency Domino',
 	href: 'https://dependency.toolsmith.online/',

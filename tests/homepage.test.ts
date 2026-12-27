@@ -20,7 +20,7 @@ it('gives mobile header links a 44px minimum tap height with vertically centered
 it('links to each live tool and keeps planned tools out of the launch links', () => {
 	const { body } = render(Homepage);
 	const [live, roadmap] = body.split('id="roadmap"');
-	for (const domain of ['resume', 'email', 'card', 'cert', 'project']) {
+	for (const domain of ['resume', 'email', 'card', 'cert', 'project', 'jobs']) {
 		expect(live).toContain(`href="https://${domain}.toolsmith.online"`);
 	}
 	expect(roadmap).toContain('Event badges');
@@ -37,6 +37,14 @@ it('groups Dependency Domino separately from the document walkthrough', () => {
 	expect(documents).not.toContain('dependency.toolsmith.online');
 	expect(developer).toContain('href="https://dependency.toolsmith.online/"');
 	expect(developer).toContain('Explore dependencies');
+});
+
+it('gives the job tracker its own section', () => {
+	const { body } = render(Homepage);
+	const [documents, rest] = body.split('Job search');
+	const [jobs] = rest.split('Developer tools');
+	expect(documents).not.toContain('jobs.toolsmith.online');
+	expect(jobs).toContain('href="https://jobs.toolsmith.online"');
 });
 
 it('serves the smaller hero image to phones', () => {

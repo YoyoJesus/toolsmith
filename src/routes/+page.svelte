@@ -2,7 +2,7 @@
 	import favicon from '#lib/assets/favicon.svg';
 	import Play from '@lucide/svelte/icons/play';
 	import ToolCard from '#lib/components/tool-card.svelte';
-	import { documentTools, dependencyDomino, upcoming } from '#lib/tools.ts';
+	import { documentTools, jobTracker, dependencyDomino, upcoming } from '#lib/tools.ts';
 	const later = [
 		'Cover letters',
 		'Reference sheets',
@@ -26,7 +26,7 @@
 	<title>Toolsmith: free tools for work and projects</title>
 	<meta
 		name="description"
-		content="Build a resume, email signature, business card, event certificate, or project report. Explore project dependencies with Dependency Domino."
+		content="Build a resume, email signature, business card, event certificate, or project report. Track job applications. Explore project dependencies with Dependency Domino."
 	/>
 </svelte:head>
 <div class="hero">
@@ -50,6 +50,8 @@
 		<div class="tiles">
 			{#each documentTools as tool}<ToolCard {...tool} />{/each}
 		</div>
+		<h2>Job search</h2>
+		<ToolCard {...jobTracker} />
 		<h2>Developer tools</h2>
 		<ToolCard {...dependencyDomino} />
 	</section>
