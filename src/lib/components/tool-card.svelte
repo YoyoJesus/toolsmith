@@ -1,7 +1,7 @@
 <script lang="ts">
 	import ArrowRight from '@lucide/svelte/icons/arrow-right';
 	import GithubIcon from './github-icon.svelte';
-	import type { Tool } from '$lib/tools';
+	import type { Tool } from '#lib/tools.ts';
 	let { name, href, action, description, output, repository, illustration }: Tool = $props();
 </script>
 

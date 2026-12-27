@@ -1,8 +1,8 @@
 <script lang="ts">
-	import favicon from '$lib/assets/favicon.svg';
+	import favicon from '#lib/assets/favicon.svg';
 	import Play from '@lucide/svelte/icons/play';
-	import ToolCard from '$lib/components/tool-card.svelte';
-	import { documentTools, dependencyDomino, upcoming } from '$lib/tools';
+	import ToolCard from '#lib/components/tool-card.svelte';
+	import { documentTools, dependencyDomino, upcoming } from '#lib/tools.ts';
 	const later = [
 		'Cover letters',
 		'Reference sheets',

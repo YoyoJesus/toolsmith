@@ -1,5 +1,5 @@
 <script lang="ts">
-	import favicon from '$lib/assets/favicon.svg';
+	import favicon from '#lib/assets/favicon.svg';
 	import '@fontsource-variable/geist';
 	import '@fontsource/dm-serif-display/latin-400.css';
 	import '../app.css';
