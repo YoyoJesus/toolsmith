@@ -141,16 +141,20 @@ p,
 h3 {
 	margin: 0;
 }
-h1 {
+.brand,
+.tagline {
+	display: block;
+}
+.brand {
 	font:
 		normal min(11.6vw, 193px)/1 'DM Serif Display',
 		serif;
 	letter-spacing: -0.06em;
 }
-h1 {
+.brand {
 	margin: 1.4vw 0 1vw;
 }
-.hero p {
+.tagline {
 	font-size: clamp(19px, 1.65vw, 31px);
 	letter-spacing: -0.025em;
 }
@@ -294,13 +298,13 @@ dialog {
 		height: 63vw;
 		min-height: 270px;
 	}
-	.hero p {
+	.tagline {
 		width: 89%;
 		margin: auto;
 		font-size: 17px;
 		text-wrap: balance;
 	}
-	h1 {
+	.brand {
 		font-size: 16vw;
 		margin: 26px 0 14px;
 	}
@@ -338,7 +342,7 @@ dialog {
 		height: min(45vw, 790px);
 		min-height: 590px;
 	}
-	h1 {
+	.brand {
 		font-size: min(10.3vw, 172px);
 		margin: 0.7vw 0 0.9vw;
 	}
@@ -535,7 +539,7 @@ main h2:after {
 		gap: 8px;
 	}
 }
-@media (min-width: 851px) and (max-width: 1000px) {
+@media (min-width: 851px) and (max-width: 1000px), (max-width: 400px) {
 	#tools .open {
 		font-size: 15px;
 	}
