@@ -62,6 +62,14 @@ it('provides captions without preloading the walkthrough on page load', () => {
 	expect(body).toMatch(/<track[^>]+kind="captions"[^>]+toolsmith-overview\.vtt/);
 });
 
+it('offers the JobSmith launch video beside the overview, with its files in place', async () => {
+	const { existsSync } = await vi.importActual<{ existsSync(path: string): boolean }>('node:fs');
+	const { body } = render(Homepage);
+	expect(body.indexOf('New: Meet JobSmith')).toBeGreaterThan(-1);
+	expect(body.indexOf('New: Meet JobSmith')).toBeLessThan(body.indexOf('Document tools overview'));
+	for (const type of ['mp4', 'vtt', 'jpg']) expect(existsSync(`static/video/jobsmith-launch.${type}`)).toBe(true);
+});
+
 it('gives each GitHub icon link a tool-specific accessible name', () => {
 	const { body } = render(Homepage);
 	for (const [name, repo] of [

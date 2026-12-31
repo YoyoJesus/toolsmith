@@ -1,5 +1,6 @@
 <script lang="ts">
 	import favicon from '#lib/assets/favicon.svg';
+	import { tick } from 'svelte';
 	import Play from '@lucide/svelte/icons/play';
 	import ToolCard from '#lib/components/tool-card.svelte';
 	import { documentTools, jobTracker, dependencyDomino, upcoming } from '#lib/tools.ts';
@@ -13,12 +14,17 @@
 		'Posters',
 		'Agendas'
 	];
+	const overview = { title: 'Document tools overview', file: 'toolsmith-overview' };
+	const launch = { title: 'Meet JobSmith', file: 'jobsmith-launch' };
+	let showing = $state(overview);
 	let movie: HTMLDialogElement;
-	let film: HTMLVideoElement;
-	function watch() {
+	let film = $state<HTMLVideoElement>();
+	async function watch(video: typeof overview) {
+		showing = video;
+		await tick();
 		movie.showModal();
 		// Native playback controls remain available if autoplay is blocked.
-		void film.play().catch(() => {});
+		void film?.play().catch(() => {});
 	}
 </script>
 
@@ -42,7 +48,14 @@
 	</header>
 	<h1>Toolsmith</h1>
 	<p>Free tools for work and projects.</p>
-	<button class="watch" onclick={watch}><Play size={14} fill="currentColor" />Document tools overview</button>
+	<div class="films">
+		<button class="watch" onclick={() => watch(launch)}>
+			<Play size={14} fill="currentColor" />New: {launch.title}
+		</button>
+		<button class="watch" onclick={() => watch(overview)}>
+			<Play size={14} fill="currentColor" />{overview.title}
+		</button>
+	</div>
 </div>
 <main>
 	<section id="tools" aria-label="Available tools">
@@ -75,17 +88,19 @@
 		</div>
 	</section>
 </main>
-<dialog bind:this={movie} aria-label="Document tools overview" onclose={() => film.pause()}>
+<dialog bind:this={movie} aria-label={showing.title} onclose={() => film?.pause()}>
 	<button onclick={() => movie.close()}>Close</button>
-	<video
-		bind:this={film}
-		preload="none"
-		playsinline
-		controls
-		src="/video/toolsmith-overview.mp4"
-		poster="/video/toolsmith-overview.jpg"
-		aria-label="Document tools overview"
-	>
-		<track kind="captions" src="/video/toolsmith-overview.vtt" srclang="en" label="English" />
-	</video>
+	{#key showing}
+		<video
+			bind:this={film}
+			preload="none"
+			playsinline
+			controls
+			src="/video/{showing.file}.mp4"
+			poster="/video/{showing.file}.jpg"
+			aria-label={showing.title}
+		>
+			<track kind="captions" src="/video/{showing.file}.vtt" srclang="en" label="English" />
+		</video>
+	{/key}
 </dialog>
