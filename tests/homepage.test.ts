@@ -35,7 +35,7 @@ it('links to each live tool and keeps planned tools out of the launch links', ()
 it('groups Dependency Domino separately from the document walkthrough', () => {
 	const { body } = render(Homepage);
 	const [documents, developer] = body.split('Developer tools');
-	expect(documents).toContain('Document tools overview');
+	expect(documents).toContain('Toolsmith overview');
 	expect(documents).not.toContain('dependency.toolsmith.online');
 	expect(developer).toContain('href="https://dependency.toolsmith.online/"');
 	expect(developer).toContain('Explore dependencies');
@@ -66,7 +66,7 @@ it('offers the JobSmith launch video beside the overview, with its files in plac
 	const { existsSync } = await vi.importActual<{ existsSync(path: string): boolean }>('node:fs');
 	const { body } = render(Homepage);
 	expect(body.indexOf('New: Meet JobSmith')).toBeGreaterThan(-1);
-	expect(body.indexOf('New: Meet JobSmith')).toBeLessThan(body.indexOf('Document tools overview'));
+	expect(body.indexOf('New: Meet JobSmith')).toBeLessThan(body.indexOf('Toolsmith overview'));
 	for (const type of ['mp4', 'vtt', 'jpg']) expect(existsSync(`static/video/jobsmith-launch.${type}`)).toBe(true);
 });
 

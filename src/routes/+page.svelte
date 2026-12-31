@@ -14,7 +14,7 @@
 		'Posters',
 		'Agendas'
 	];
-	const overview = { title: 'Document tools overview', file: 'toolsmith-overview' };
+	const overview = { title: 'Toolsmith overview', file: 'toolsmith-overview' };
 	const launch = { title: 'Meet JobSmith', file: 'jobsmith-launch' };
 	let showing = $state(overview);
 	let movie: HTMLDialogElement;
