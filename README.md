@@ -1,10 +1,10 @@
 # Toolsmith
 
-Toolsmith brings together free document tools and [Dependency Domino](https://dependency.toolsmith.online/), a dependency graph and advisory viewer.
+Toolsmith brings together free document tools, a job tracker, and [Dependency Domino](https://dependency.toolsmith.online/), a dependency graph and advisory viewer.
 
 Live at [www.toolsmith.online](https://www.toolsmith.online/).
 
-![Toolsmith homepage with the smithy illustration, document tools, and Dependency Domino](docs/homepage.webp)
+![Toolsmith homepage with the smithy illustration, document tools, job tracker, Dependency Domino, and roadmap](docs/homepage.webp)
 
 ## Develop
 
