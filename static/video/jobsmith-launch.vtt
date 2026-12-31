@@ -1,0 +1,125 @@
+WEBVTT
+
+hook-1
+00:00:00.200 --> 00:00:02.100
+When you’re applying for jobs,
+
+hook-2
+00:00:02.100 --> 00:00:05.326
+it’s easy to lose track of which resume
+went where.
+
+jordan-1
+00:00:05.700 --> 00:00:10.144
+Meet Jordan Reyes, a fictional product
+designer from Cleveland.
+
+board-1
+00:00:10.700 --> 00:00:14.700
+Jordan tracks applications and deadlines in
+JobSmith.
+
+board-2
+00:00:14.700 --> 00:00:18.711
+The tracker stores the data in this
+browser, and there’s no account.
+
+link-1
+00:00:20.700 --> 00:00:24.314
+For this role, Jordan opens Edit in
+ResumeSmith.
+
+resume-1
+00:00:27.900 --> 00:00:31.640
+ResumeSmith opens the editor and shows the
+same job,
+
+resume-2
+00:00:31.640 --> 00:00:33.433
+right above the resume.
+
+occupations-1
+00:00:34.400 --> 00:00:37.260
+ResumeSmith sends the job title to its
+server
+
+occupations-2
+00:00:37.260 --> 00:00:42.180
+and to the O*NET database from the U.S.
+Department of Labor.
+
+occupations-3
+00:00:42.180 --> 00:00:44.369
+Jordan picks the closest match.
+
+suggest-1
+00:00:45.333 --> 00:00:49.020
+Resume text goes to OpenAI only when Jordan
+
+suggest-2
+00:00:49.020 --> 00:00:52.191
+presses the Suggest resume changes button.
+
+review-1
+00:00:52.500 --> 00:00:54.840
+Jordan compares the before and after text
+
+review-2
+00:00:54.840 --> 00:00:57.613
+and applies the changes they want.
+
+save-1
+00:01:00.500 --> 00:01:04.950
+Save to job attaches the tailored resume to
+the application.
+
+sent-1
+00:01:06.000 --> 00:01:11.220
+When Jordan moves the job to Applied,
+JobSmith keeps a Sent copy.
+
+sent-2
+00:01:11.220 --> 00:01:14.976
+That copy stays the same as the current
+resume changes.
+
+export-1
+00:01:16.000 --> 00:01:18.600
+To move a file, open More in ResumeSmith.
+
+export-2
+00:01:18.600 --> 00:01:22.996
+Choose Backup and restore, then Download
+current data.
+
+transfer-1
+00:01:24.700 --> 00:01:28.120
+In JobSmith, attach that backup to a job.
+
+transfer-2
+00:01:28.120 --> 00:01:30.251
+Use Download to take it back out.
+
+restore-1
+00:01:31.700 --> 00:01:35.900
+Open the downloaded file in ResumeSmith to
+restore it.
+
+restore-2
+00:01:35.900 --> 00:01:39.140
+This works in every browser, including
+Safari,
+
+restore-3
+00:01:39.140 --> 00:01:41.547
+where the direct link is unavailable.
+
+email-1
+00:01:43.667 --> 00:01:48.709
+EmailSmith can save Jordan’s email
+signature to a job the same way.
+
+end-1
+00:01:49.667 --> 00:01:54.143
+JobSmith is free to use at
+jobs.toolsmith.online.

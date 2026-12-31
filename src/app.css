@@ -161,12 +161,18 @@ button {
 	background: none;
 	border: none;
 }
+.films {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px;
+	margin-top: 23px;
+}
 .watch {
 	border: 1px solid #e6b68b9c;
 	background: #1c0f1bc9;
 	font-weight: 500;
 	border-radius: 4px;
-	margin: 23px auto 0;
 	padding: 11px 22px;
 	gap: 12px;
 	font-size: 16px;
@@ -301,6 +307,8 @@ dialog {
 	.watch {
 		font-size: 14px;
 		padding: 10px 17px;
+	}
+	.films {
 		margin-top: 20px;
 	}
 	.tiles {
