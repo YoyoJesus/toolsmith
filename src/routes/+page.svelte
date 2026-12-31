@@ -16,6 +16,20 @@
 	];
 	const overview = { title: 'Toolsmith overview', file: 'toolsmith-overview' };
 	const launch = { title: 'Meet JobSmith', file: 'jobsmith-launch' };
+	const url = 'https://www.toolsmith.online/';
+	const title = 'Toolsmith: free document, job search, and developer tools';
+	const description =
+		'Free browser tools to make resumes, email signatures, business cards, certificates, and project reports, track job applications, and explore dependencies.';
+	const image = `${url}og.jpg`;
+	const imageAlt = 'Toolsmith: free document, job search, and developer tools, above a blacksmith forge at dusk';
+	const website = JSON.stringify({
+		'@context': 'https://schema.org',
+		'@type': 'WebSite',
+		name: 'Toolsmith',
+		url,
+		description,
+		inLanguage: 'en'
+	});
 	let showing = $state(overview);
 	let movie: HTMLDialogElement;
 	let film = $state<HTMLVideoElement>();
@@ -29,11 +43,26 @@
 </script>
 
 <svelte:head>
-	<title>Toolsmith: free tools for work and projects</title>
-	<meta
-		name="description"
-		content="Build a resume, email signature, business card, event certificate, or project report. Track job applications. Explore project dependencies with Dependency Domino."
-	/>
+	<title>{title}</title>
+	<meta name="description" content={description} />
+	<link rel="canonical" href={url} />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Toolsmith" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:url" content={url} />
+	<meta property="og:title" content={title} />
+	<meta property="og:description" content={description} />
+	<meta property="og:image" content={image} />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:alt" content={imageAlt} />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content={title} />
+	<meta name="twitter:description" content={description} />
+	<meta name="twitter:image" content={image} />
+	<meta name="twitter:image:alt" content={imageAlt} />
+	{@html `<script type="application/ld+json">${website}</${'script'}>`}
 </svelte:head>
 <div class="hero">
 	<picture>
@@ -46,8 +75,10 @@
 		</a>
 		<nav aria-label="Primary navigation"><a href="#tools">Tools</a><a href="#roadmap">Roadmap</a></nav>
 	</header>
-	<h1>Toolsmith</h1>
-	<p>Free tools for work and projects.</p>
+	<h1>
+		<span class="brand">Toolsmith</span>
+		<span class="tagline">Free document, job search, and developer tools</span>
+	</h1>
 	<div class="films">
 		<button class="watch" onclick={() => watch(launch)}>
 			<Play size={14} fill="currentColor" />New: {launch.title}
